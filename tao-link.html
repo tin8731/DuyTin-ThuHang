@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tạo Link Mời Cưới</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Be+Vietnam+Pro:wght@300;400;500&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+  :root { --ivory:#f8f4ec; --cream:#efe7d8; --sage:#8a9a7b; --sage-light:#c9d2bd; --olive:#4a5442; --gold:#b8975a; --ink:#2f332c; --muted:#6f7268; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--ivory); color: var(--ink); font-family: 'Be Vietnam Pro', sans-serif; font-weight: 300; line-height: 1.6; padding: 40px 16px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  h1 { font-family: 'Great Vibes', cursive; font-weight: 400; font-size: 3rem; color: var(--olive); text-align: center; }
+  .sub { text-align: center; color: var(--muted); margin-bottom: 32px; }
+  .card { background: #fff; border: 1px solid var(--cream); padding: 28px 22px; margin-bottom: 24px; }
+  label { display: block; font-size: .75rem; letter-spacing: .15em; text-transform: uppercase; color: var(--muted); margin: 16px 0 6px; }
+  label:first-child { margin-top: 0; }
+  input, select, textarea { width: 100%; padding: 12px 14px; border: 1px solid var(--sage-light); background: var(--ivory); font: inherit; font-size: 1rem; color: var(--ink); outline: none; }
+  input:focus, select:focus, textarea:focus { border-color: var(--sage); }
+  .hint { font-size: .8rem; color: var(--muted); margin-top: 4px; }
+  .btn { padding: 12px 22px; border: 1px solid var(--olive); background: var(--olive); color: #fff; font: inherit; font-size: .8rem; letter-spacing: .15em; text-transform: uppercase; cursor: pointer; }
+  .btn:hover { background: var(--sage); border-color: var(--sage); }
+  .btn.ghost { background: none; color: var(--olive); }
+  .btn.ghost:hover { background: var(--olive); color: #fff; }
+  .btn.sm { padding: 7px 12px; font-size: .7rem; letter-spacing: .08em; }
+  .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+  .row { border-top: 1px solid var(--cream); padding: 14px 0; }
+  .row:first-child { border-top: 0; }
+  .row b { font-weight: 500; }
+  .row code { display: block; font-size: .8rem; color: var(--muted); word-break: break-all; margin: 4px 0 10px; }
+  .row .actions { margin-top: 0; }
+  #results:empty::before { content: 'Chưa có link nào.'; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Tạo link mời cưới</h1>
+  <p class="sub">Nhập tên khách mời, mỗi dòng một người, để tạo link thiệp riêng cho từng người.</p>
+
+  <div class="card">
+    <label for="base">Link thiệp gốc</label>
+    <input id="base">
+    <p class="hint">Sau khi đưa thiệp lên mạng, hãy dán link thật vào đây (ví dụ https://tenban.github.io/thiep/index.html).</p>
+
+    <label for="ben">Khách của</label>
+    <select id="ben">
+      <option value="trai">Nhà trai (mở sẵn tab Nhà Trai)</option>
+      <option value="gai">Nhà gái (mở sẵn tab Nhà Gái)</option>
+    </select>
+
+    <label for="names">Tên khách mời</label>
+    <textarea id="names" rows="6" placeholder="Bạn Tín và người thương&#10;Anh Nam và gia đình&#10;Chị Lan"></textarea>
+
+    <div class="actions">
+      <button class="btn" id="gen">Tạo link</button>
+      <button class="btn ghost" id="copyAll">Copy tất cả</button>
+    </div>
+  </div>
+
+  <div class="card" id="results"></div>
+</div>
+
+<script>
+  const $ = id => document.getElementById(id);
+  // Mặc định: file index.html nằm cùng thư mục với trang này
+  const defaultBase = new URL('index.html', location.href).href;
+  try { $('base').value = localStorage.getItem('thiep-base') || defaultBase; } catch { $('base').value = defaultBase; }
+
+  let links = [];
+  const makeLink = name => {
+    const u = new URL($('base').value.trim() || defaultBase);
+    u.searchParams.set('name', name);
+    u.searchParams.set('ben', $('ben').value);
+    return u.href;
+  };
+  const invite = l => `Trân trọng kính mời ${l.name} tới dự lễ cưới của Minh Khôi & Thu Hà. Thiệp mời: ${l.url}`;
+
+  function copy(text, btn) {
+    navigator.clipboard.writeText(text).then(() => {
+      const old = btn.textContent;
+      btn.textContent = 'Đã copy ✓';
+      setTimeout(() => btn.textContent = old, 1500);
+    });
+  }
+
+  $('gen').addEventListener('click', () => {
+    try { localStorage.setItem('thiep-base', $('base').value.trim()); } catch {}
+    let names = $('names').value.split('\n').map(s => s.trim()).filter(Boolean);
+    try {
+      links = names.map(name => ({ name, url: makeLink(name) }));
+    } catch {
+      alert('Link thiệp gốc không hợp lệ.');
+      return;
+    }
+    const box = $('results');
+    box.innerHTML = '';
+    links.forEach(l => {
+      const row = document.createElement('div');
+      row.className = 'row';
+      row.innerHTML = '<b></b><code></code><div class="actions">' +
+        '<button class="btn sm" data-a="link">Copy link</button>' +
+        '<button class="btn sm ghost" data-a="msg">Copy lời mời</button>' +
+        '<a class="btn sm ghost" target="_blank" rel="noopener">Xem thử</a></div>';
+      row.querySelector('b').textContent = l.name;
+      row.querySelector('code').textContent = l.url;
+      row.querySelector('a').href = l.url;
+      row.querySelector('[data-a=link]').onclick = e => copy(l.url, e.target);
+      row.querySelector('[data-a=msg]').onclick = e => copy(invite(l), e.target);
+      box.appendChild(row);
+    });
+  });
+
+  $('copyAll').addEventListener('click', e => {
+    if (links.length) copy(links.map(l => `${l.name}: ${l.url}`).join('\n'), e.target);
+  });
+</script>
+</body>
+</html>
