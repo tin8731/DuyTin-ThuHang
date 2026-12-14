@@ -58,7 +58,14 @@
     </select>
 
     <label for="gio">Giờ tiệc</label>
-    <input id="gio" inputmode="numeric" placeholder="17:00" maxlength="5" autocomplete="off">
+    <input
+    id="gio"
+    type="text"
+    inputmode="numeric"
+    placeholder="17:00"
+    maxlength="5"
+    autocomplete="off"
+>
     <p class="hint" id="gioHint">Nhập dạng 16:00. Để trống thì thiệp dùng giờ mặc định 17:00.</p>
 
     <label for="names">Tên khách mời</label>
@@ -112,6 +119,15 @@
     return u.href;
   };
 
+  document.getElementById('gio').addEventListener('input', function () {
+    let value = this.value.replace(/\D/g, '').slice(0, 4);
+
+    if (value.length > 2) {
+        value = value.slice(0, 2) + ':' + value.slice(2);
+    }
+
+    this.value = value;
+});
   function checkTime() {
     const bad = normTime($('gio').value) === null;
     $('gio').style.borderColor = bad ? '#c0392b' : '';
