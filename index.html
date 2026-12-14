@@ -227,6 +227,7 @@
   .venue h3 { font-size: 16px; }
   .venue .place { margin-top: 8px; font-size: 15px; }
   .venue .addr { max-width: 280px; font-size: 12px; line-height: 1.6; color: var(--brown-2); }
+  .venue .note-sm { margin: 2px 0 4px; font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--brown-2); opacity: .85; }
   .venue .housebg { z-index: -1; } /* nằm dưới bản đồ; không đặt z-index cho iframe vì Google Maps sẽ không tải */
   .venue iframe { width: 100%; max-width: 338px; height: 268px; margin-top: 14px; border: 0; border-radius: 15px; box-shadow: 4px 4px 8px rgba(0,0,0,.12); }
   .dir { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; font-weight: 600; font-size: 14px; color: var(--brown-2); text-decoration: none; }
@@ -357,6 +358,7 @@
     .flow-nav { display: block; }
     .venue iframe { max-width: 560px; height: 380px; }
     .venue .addr { max-width: 440px; font-size: 14px; }
+    .venue .note-sm { font-size: 12px; }
     .dots i { width: 48px; height: 48px; }
     textarea.field, .note textarea.field { height: 130px; }
   }
@@ -533,6 +535,7 @@ LỄ THÀNH HÔN CỦA CON CHÚNG TÔI</div>
     <img class="housebg" src="imageLayout/house-background.webp" alt="" style="top:-10%;width:135%">
     <h3 class="h">Tiệc cưới sẽ tổ chức tại</h3>
     <div class="place" id="paPlace"></div>
+    <div class="note-sm" id="paNote" hidden></div>
     <div class="addr" id="paAddr"></div>
     <iframe id="map" title="Bản đồ" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     <a class="dir" id="dirLink" target="_blank" rel="noopener">
@@ -662,7 +665,8 @@ LỄ THÀNH HÔN CỦA CON CHÚNG TÔI</div>
     gai: {
       ceremony: { title: 'Lễ Vu Quy', place: 'Tư gia nhà gái', time: '09:00', date: '2026-12-28', lunar: '20 tháng 11 năm Bính Ngọ' },
       party: { time: '17:00', date: '2026-12-27', lunar: '19 tháng 11 năm Bính Ngọ', welcome: '16:30',
-               place: 'Tư gia nhà gái', addr: 'nhà văn hóa cụm 4, đường Đỗ Bá Lược thôn Vĩnh Kỳ, Xã Ô Diên , TP.Hà Nội',
+               place: 'Nhà Văn Hóa Cụm 4', note: '(Mặt sau trường mầm non Tân Hội A)',
+               addr: 'Đường Đỗ Bá Lược, thôn Vĩnh Kỳ, Xã Ô Diên, TP. Hà Nội',
                map: '21.094176, 105.698964' }, // dán toạ độ nhà gái dạng 'vĩ độ,kinh độ'; để trống thì bản đồ tìm theo địa chỉ
     },
   };
@@ -728,8 +732,10 @@ LỄ THÀNH HÔN CỦA CON CHÚNG TÔI</div>
     $('ceTitle').textContent = `${ce.title} được cử hành tại\n${ce.place}`;
     fillDate('ce', ce);
     fillDate('pa', pa);
-    $('twin').innerHTML = (pa.welcome ? `<div><span>Đón khách</span><b>${pa.welcome}</b></div>` : '') + `<div><span>Khai tiệc</span><b>${pa.time}</b></div>`;
+    //$('twin').innerHTML = (pa.welcome ? `<div><span>Đón khách</span><b>${pa.welcome}</b></div>` : '') + `<div><span>Khai tiệc</span><b>${pa.time}</b></div>`;
     $('paPlace').textContent = pa.place;
+    $('paNote').textContent = pa.note || '';
+    $('paNote').hidden = !pa.note;
     $('paAddr').textContent = pa.addr;
     // Bản đồ + chỉ đường: ưu tiên toạ độ (map) để ghim đúng nhà, không có thì tìm theo địa chỉ
     const q = encodeURIComponent(`${pa.place}, ${pa.addr}`);

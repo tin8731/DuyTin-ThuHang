@@ -83,7 +83,8 @@
     trai: { couple: 'Duy Tín & Thu Hằng', time: '17:00', date: '2026-12-27', lunar: '19 tháng 11 năm Bính Ngọ',
             place: 'Tư gia nhà trai', addr: 'Số 06, ngách 79/45 Cụm 1 Tân Lập, Xã Ô Diên, TP.Hà Nội' },
     gai:  { couple: 'Thu Hằng & Duy Tín', time: '17:00', date: '2026-12-27', lunar: '19 tháng 11 năm Bính Ngọ',
-            place: 'Tư gia nhà gái', addr: 'Số 80, dường Phan Xích Tân Hội, Xã Ô Diên, TP.Hà Nội' },
+            place: 'Nhà Văn Hóa Cụm 4', note: 'mặt sau trường mầm non Tân Hội A',
+            addr: 'Đường Đỗ Bá Lược, thôn Vĩnh Kỳ, Xã Ô Diên, TP. Hà Nội' },
   };
   const WD = ['Chủ Nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
 
@@ -127,7 +128,7 @@
     const day = `${WD[d.getDay()]}, ngày ${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}/${d.getFullYear()}`;
     return `Trân trọng kính mời ${name} tới dự tiệc cưới của ${s.couple}.\n`
       + `Vào lúc ${s.time}, ${day} (tức ngày ${s.lunar}).\n`
-      + `Tại: ${s.place}, ${s.addr}.\n`
+      + `Tại: ${s.place}${s.note ? ` (${s.note})` : ''}, ${s.addr}.\n`
       + `Thiệp mời: ${url}`;
   }
 
