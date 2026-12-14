@@ -732,7 +732,7 @@ LỄ THÀNH HÔN CỦA CON CHÚNG TÔI</div>
     $('ceTitle').textContent = `${ce.title} được cử hành tại\n${ce.place}`;
     fillDate('ce', ce);
     fillDate('pa', pa);
-    //$('twin').innerHTML = (pa.welcome ? `<div><span>Đón khách</span><b>${pa.welcome}</b></div>` : '') + `<div><span>Khai tiệc</span><b>${pa.time}</b></div>`;
+    $('twin').innerHTML = (pa.welcome ? `<div><span>Đón khách</span><b>${pa.welcome}</b></div>` : '') + `<div><span>Khai tiệc</span><b>${pa.time}</b></div>`;
     $('paPlace').textContent = pa.place;
     $('paNote').textContent = pa.note || '';
     $('paNote').hidden = !pa.note;
