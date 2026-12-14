@@ -53,9 +53,13 @@
 
     <label for="ben">Khách của</label>
     <select id="ben">
-      <option value="trai">Nhà trai (tiệc 17:00)</option>
-      <option value="gai">Nhà gái (tiệc 17:00)</option>
+      <option value="trai">Nhà trai</option>
+      <option value="gai">Nhà gái</option>
     </select>
+
+    <label for="gio">Giờ tiệc</label>
+    <input id="gio" inputmode="numeric" placeholder="17:00" maxlength="5" autocomplete="off">
+    <p class="hint" id="gioHint">Nhập dạng 16:00. Để trống thì thiệp dùng giờ mặc định 17:00.</p>
 
     <label for="names">Tên khách mời</label>
     <textarea id="names" rows="6" placeholder="Anh Nam và gia đình&#10;Chị Lan&#10;Bạn Minh và người thương"></textarea>
@@ -88,15 +92,37 @@
   try { stored = localStorage.getItem('thiep-base') || ''; } catch {}
   $('base').value = /^https?:\/\//.test(stored) ? stored : SITE;
 
+  /* Giờ tiệc nhập tay: chấp nhận 16:00, 16h, 16h30, 16.30 -> "16:00"; sai định dạng -> null; để trống -> '' */
+  function normTime(s) {
+    s = String(s || '').trim();
+    if (!s) return '';
+    const m = s.match(/^(\d{1,2})\s*(?:[:hH.]\s*(\d{2})?)?$/);
+    if (!m || +m[1] > 23 || +(m[2] || 0) > 59) return null;
+    return `${String(+m[1]).padStart(2, '0')}:${m[2] || '00'}`;
+  }
+  const customTime = () => normTime($('gio').value) || '';
+
   const makeLink = name => {
     const u = new URL($('base').value.trim() || SITE);
     u.searchParams.set('name', name);
     u.searchParams.set('ben', $('ben').value);
+    if (customTime()) u.searchParams.set('gio', customTime());
+    else u.searchParams.delete('gio');
     return u.href;
   };
 
+  function checkTime() {
+    const bad = normTime($('gio').value) === null;
+    $('gio').style.borderColor = bad ? '#c0392b' : '';
+    $('gioHint').textContent = bad
+      ? 'Giờ chưa đúng định dạng, hãy nhập dạng 16:00.'
+      : `Nhập dạng 16:00. Để trống thì thiệp dùng giờ mặc định ${SIDES[$('ben').value].time}.`;
+    return !bad;
+  }
+
   function invite(name, url) {
-    const s = SIDES[$('ben').value];
+    const s = { ...SIDES[$('ben').value] };
+    if (customTime()) s.time = customTime();
     const d = new Date(s.date + 'T00:00:00');
     const day = `${WD[d.getDay()]}, ngày ${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}/${d.getFullYear()}`;
     return `Trân trọng kính mời ${name} tới dự tiệc cưới của ${s.couple}.\n`
@@ -111,7 +137,8 @@
     try { url = makeLink(first); } catch {}
     $('preview').textContent = invite(first, url);
   }
-  ['base', 'ben', 'names'].forEach(id => $(id).addEventListener('input', showPreview));
+  ['base', 'ben', 'gio', 'names'].forEach(id => $(id).addEventListener('input', () => { checkTime(); showPreview(); }));
+  checkTime();
   showPreview();
 
   let links = [];
@@ -124,6 +151,7 @@
   }
 
   $('gen').addEventListener('click', () => {
+    if (!checkTime()) { $('gio').focus(); return; }
     try { localStorage.setItem('thiep-base', $('base').value.trim()); } catch {}
     const names = $('names').value.split('\n').map(s => s.trim()).filter(Boolean);
     try {
