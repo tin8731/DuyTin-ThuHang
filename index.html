@@ -726,8 +726,8 @@ LỄ THÀNH HÔN CỦA CON CHÚNG TÔI</div>
   }
 
   function showSide(s) {
-    const { ceremony: ce, party: pa } = SIDES[s];
-    $('infoCard').classList.toggle('bride-first', s === 'gai');
+    // Thông tin lễ cưới luôn theo nhà trai (Lễ Thành Hôn), kể cả link nhà gái; chỉ phần tiệc đổi theo từng nhà
+    const ce = SIDES.trai.ceremony, pa = SIDES[s].party;
     $('ceTitle').textContent = `${ce.title} được cử hành tại\n${ce.place}`;
     fillDate('ce', ce);
     fillDate('pa', pa);
