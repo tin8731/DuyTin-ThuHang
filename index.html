@@ -1,1028 +1,429 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" class="no-js">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Thiệp Cưới Duy Tín & Thu Hằng</title>
+<title>Thiệp Cưới Duy Tín &amp; Thu Hằng</title>
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
 <meta name="description" content="Trân trọng kính mời bạn đến chung vui trong ngày trọng đại của chúng mình.">
+<meta name="theme-color" content="#44621c">
 <!-- Ảnh + tiêu đề khi gửi link qua Zalo/Messenger/Facebook (cần link tuyệt đối) -->
 <meta property="fb:app_id" content="1150866577934167">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://duytin-thuhang.onrender.com/">
-<meta property="og:title" content="Thiệp Cưới Duy Tín & Thu Hằng">
-<meta property="og:description" content="Trân trọng kính mời bạn đến chung vui trong ngày trọng đại của chúng mình.">
+<meta property="og:title" content="Thiệp Cưới Duy Tín &amp; Thu Hằng">
+<meta property="og:description" content="Trân trọng kính mời quý khách đến chung vui và chúc phúc cho gia đình chúng tôi trong ngày trọng đại.">
 <meta property="og:locale" content="vi_VN">
-<meta property="og:image" content="https://duytin-thuhang.onrender.com/images/og.jpg">
-<meta property="og:image:secure_url" content="https://duytin-thuhang.onrender.com/images/og.jpg">
+<meta property="og:image" content="https://duytin-thuhang.onrender.com/images/og.jpg?v=20261221">
+<meta property="og:image:secure_url" content="https://duytin-thuhang.onrender.com/images/og.jpg?v=20261221">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Thiệp cưới Duy Tín & Thu Hằng">
+<meta property="og:image:alt" content="Thiệp cưới Duy Tín &amp; Thu Hằng">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=EB+Garamond:ital@0;1&family=The+Nautigal:wght@400;700&family=Ms+Madi&display=swap&subset=vietnamese" rel="stylesheet"><style>
-  /* Phong cách "Minimalism Nâu": nền kem, giấy nâu nhạt, chữ nâu trầm */
-  :root {
-    --bg: #fff7f3;
-    --card: #f6eadd;
-    --brown: #7c6a60;
-    --brown-2: #918077;
-    --brown-3: #827771;
-    --light: #ded9d7;
-    --tnr: "Times New Roman", Times, serif;
-    --bask: Baskerville, "Times New Roman", Times, serif;
-    --corm: "Cormorant Garamond", "Times New Roman", serif;
-    --ebg: "EB Garamond", "Times New Roman", serif;
-    --naut: "The Nautigal", "EB Garamond", serif; /* dự phòng serif thay vì cursive (Comic Sans) khi font chưa tải */
-    --madi: "Ms Madi", "EB Garamond", serif;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body { background: #fff; color: var(--brown); font-family: var(--bask); line-height: 1.5; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
-  body.locked { overflow: hidden; }
-  img { display: block; max-width: 100%; }
-  a { color: inherit; }
-  button { font: inherit; color: inherit; }
-
-  /* ---------- Khung trang: cột hẹp giữa màn hình ---------- */
-  .page { position: relative; max-width: 480px; min-height: 100vh; margin: 0 auto; background: var(--bg); overflow: hidden; isolation: isolate; }
-  .page::before { content: ''; position: absolute; inset: 0; background: url('imageLayout/paper.webp') top center / 100% auto; opacity: .4; mix-blend-mode: multiply; pointer-events: none; z-index: 0; }
-  .page > * { position: relative; z-index: 1; }
-
-  .h { font-family: var(--tnr); font-weight: 700; text-transform: uppercase; letter-spacing: .03em; font-size: 20px; text-align: center; color: var(--brown); }
-  .muted { color: var(--brown-2); }
-
-  /* Hoa khô trang trí, trôi nhẹ */
-  .deco { position: absolute; pointer-events: none; z-index: 3; animation: float 5s ease-in-out infinite; will-change: transform; filter: drop-shadow(4px 4px 2px rgba(0,0,0,.25)); }
-  .deco img { display: block; width: 100%; max-width: none; }
-  .flip img { transform: scaleX(-1); }
-  .leafbg { position: absolute; pointer-events: none; max-width: none; opacity: .1; z-index: 0; }
-  .housebg { position: absolute; left: 50%; pointer-events: none; max-width: none; opacity: .08; mix-blend-mode: multiply; transform: translateX(-50%); z-index: 0; }
-
-  /* Card giấy */
-  .card-wrap { position: relative; width: 88%; max-width: 420px; margin: 0 auto; }
-  .card { position: relative; overflow: hidden; border-radius: 12px; padding: 36px 20px 40px; text-align: center; background: var(--card); box-shadow: 4px 4px 8px rgba(0,0,0,.18); }
-  .card::before { content: ''; position: absolute; inset: 0; background: url('imageLayout/paper.webp') center / cover; opacity: .5; mix-blend-mode: multiply; pointer-events: none; }
-  .stack { position: relative; display: flex; flex-direction: column; align-items: center; gap: 24px; }
-
-  .pill { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 999px; padding: 9px 26px; background: var(--brown); color: var(--light); font-family: var(--bask); font-size: 14px; letter-spacing: .06em; cursor: pointer; text-decoration: none; transition: transform .2s; }
-  .pill:hover { transform: scale(1.04); }
-  .pill:disabled { opacity: .6; cursor: not-allowed; transform: none; }
-
-  /* Hiện dần khi cuộn */
-  .reveal { opacity: 0; transform: translateY(30px); transition: opacity 1s ease, transform 1s ease; }
-  .reveal.show { opacity: 1; transform: none; }
-
-  /* ---------- Màn hình mở thiệp ---------- */
-  #cover { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; overflow: hidden; perspective: 1800px; text-align: center; padding: 20px; transition: opacity .5s ease, visibility .5s; }
-  #cover.split { pointer-events: none; }
-  #cover.hide { opacity: 0; visibility: hidden; }
-  /* Nền là hai cánh cửa giấy, mở ra hai bên để lộ thiệp */
-  .door { position: absolute; top: 0; bottom: 0; z-index: 0; width: 50.5%; background: linear-gradient(135deg, #f4e9de 0%, #ead9c8 50%, #dfc8b3 100%) 0 0 / 100vw 100% no-repeat; backface-visibility: hidden; will-change: transform; transition: transform 1.4s cubic-bezier(.45, 0, .2, 1), filter 1.4s ease, opacity 1.2s cubic-bezier(.6, 0, .9, .4); }
-  .door::before { content: ''; position: absolute; inset: 0; background: url('imageLayout/paper.webp') center / cover; opacity: .35; mix-blend-mode: multiply; }
-  .door.l { left: 0; transform-origin: left center; }
-  .door.r { right: 0; transform-origin: right center; background-position: right 0; }
-  #cover.split .door { opacity: 0; filter: brightness(.93); }
-  #cover.split .door.l { transform: rotateY(88deg); }
-  #cover.split .door.r { transform: rotateY(-88deg); }
-  #cover.split .door.l { box-shadow: inset -12px 0 18px -14px rgba(90,60,40,.35); }
-  #cover.split .door.r { box-shadow: inset 12px 0 18px -14px rgba(90,60,40,.35); }
-  .seam { position: absolute; z-index: 1; left: 50%; top: 0; bottom: 0; width: 2px; margin-left: -1px; opacity: 0; transform: scaleY(0); background: linear-gradient(transparent, #fff8ee 18%, #fff8ee 82%, transparent); box-shadow: 0 0 24px 6px rgba(255,240,220,.85); transition: opacity .5s, transform .6s cubic-bezier(.2, .8, .2, 1); }
-  #cover.away .seam { opacity: 1; transform: scaleY(1); }
-  #cover.split .seam { opacity: 0; transition: opacity .6s; }
-  #cover.split .falls { opacity: 0; transition: opacity .8s; }
-  /* Thiệp + dấu sáp; khi mở thì cả khối bay vụt lên */
-  .cover-env { position: relative; z-index: 10; width: min(600px, 100%); animation: fadeUp 1.2s ease both; }
-  #cover.away .cover-env { animation: envelope-away .8s ease-in forwards; }
-  .cover-card { position: relative; isolation: isolate; padding: 90px 24px 32px; overflow: hidden; border-radius: 6px; background: #fcf8f3; box-shadow: 0 30px 60px -12px rgba(90,60,40,.4), 0 0 40px rgba(124,106,96,.15); }
-  .cover-card .cg { position: absolute; top: -10px; width: 120px; max-width: none; pointer-events: none; filter: drop-shadow(2px 3px 2px rgba(0,0,0,.15)); }
-  .cover-card .cg.l { left: -22px; transform: rotate(-8deg); }
-  .cover-card .cg.r { right: -22px; transform: rotate(8deg) scaleX(-1); }
-  .cover-glow { position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0; background: radial-gradient(ellipse at center top, rgba(124,106,96,.2) 0%, transparent 70%); transition: opacity .3s; }
-  #cover.opening .cover-glow { opacity: 1; }
-  /* Dấu sáp trái tim: đập nhẹ khi chờ; khi bấm thì rung, nứt đôi, hai mảnh rơi xuống */
-  .seal { position: absolute; z-index: 30; left: 50%; top: 51px; width: 56px; height: 56px; border-radius: 50%; display: flex; align-items: center; justify-content: center; transform: translate(-50%, -50%); background: radial-gradient(circle at 30% 30%, #8a776c, #5e4c42 72%); box-shadow: 0 4px 20px rgba(124,106,96,.5), inset 0 2px 4px rgba(255,255,255,.3), inset 0 -3px 6px rgba(0,0,0,.22); animation: seal-pulse 2s ease-in-out infinite; }
-  .seal svg { width: 28px; height: 28px; color: #fff; filter: drop-shadow(0 1px 1px rgba(0,0,0,.25)); }
-  /* Khi mở: dấu sáp giữ nguyên, phóng to và toả sáng rồi bay lên cùng thiệp */
-  #cover.opening .seal { animation: seal-glow .7s ease-out forwards; }
-  .seal-flash { position: absolute; z-index: 28; left: 50%; top: 51px; width: 56px; height: 56px; border-radius: 50%; opacity: 0; pointer-events: none; transform: translate(-50%, -50%); background: radial-gradient(circle, rgba(255,250,240,.95) 0%, rgba(255,236,210,.55) 40%, transparent 70%); }
-  #cover.opening .seal-flash { animation: seal-flash .8s .12s ease-out forwards; }
-  .seal-ring { position: absolute; z-index: 29; left: 50%; top: 51px; width: 56px; height: 56px; border: 3px solid #7c6a60; border-radius: 50%; opacity: 0; pointer-events: none; transform: translate(-50%, -50%); }
-  .seal-ring.r2 { border-width: 2px; border-color: #c9a97e; }
-  #cover.opening .seal-ring { animation: seal-ring .7s .12s ease-out forwards; }
-  #cover.opening .seal-ring.r2 { animation-delay: .3s; }
-  .burst { position: absolute; inset: 0; z-index: 100; pointer-events: none; }
-  .burst svg, .shower svg { position: absolute; width: 1em; height: 1em; opacity: 0; }
-  .burst svg { animation: particle-burst 1.5s cubic-bezier(.25, .46, .45, .94) forwards; }
-  .burst .sp, .shower .sp { filter: drop-shadow(0 0 4px rgba(255,236,200,.95)); }
-  /* Mưa lá rơi phủ trang ngay sau khi mở */
-  .shower { position: fixed; inset: 0; z-index: 40; overflow: hidden; pointer-events: none; }
-  .shower svg { top: -30px; animation: ambient-fall ease-in-out forwards; }
-
-  /* Trang thiệp hiện ra có dàn dựng sau khi cửa mở */
-  body:not(.opened) .hero .eyebrow, body:not(.opened) .names > *, body:not(.opened) .hero .frame { opacity: 0; }
-  body.opened .hero { animation: heroZoom 2s cubic-bezier(.2, .7, .2, 1) both; }
-  body.opened .hero .eyebrow { animation: eyebrowIn 1.1s .35s ease both; }
-  body.opened .names > :first-child { animation: slideL 1s .6s cubic-bezier(.2, .7, .2, 1) both; }
-  body.opened .names > :last-child { animation: slideR 1s .6s cubic-bezier(.2, .7, .2, 1) both; }
-  body.opened .names .amp { animation: ampPop .9s .95s cubic-bezier(.3, 1.6, .5, 1) both; }
-  body.opened .hero .frame { animation: frameIn 1.3s 1s cubic-bezier(.2, .7, .2, 1) both; }
-  .cover-names { position: relative; font-family: var(--ebg); font-size: clamp(30px, 8vw, 38px); line-height: 1.15; color: #6f5a4f; }
-  .cover-names i { display: block; font-style: normal; font-size: .5em; line-height: 1; }
-  .cover-div { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 12px 0 8px; color: var(--brown-2); font-size: 14px; }
-  .cover-div::before, .cover-div::after { content: ''; width: 38px; height: 1px; background: #91807788; }
-  .cover-date { font-family: var(--ebg); font-size: 19px; color: var(--brown-2); }
-  .cover-invite { font-family: var(--ebg); font-size: 18px; color: var(--brown-2); margin-top: 14px; }
-  .cover-guest { font-family: var(--ebg); font-style: italic; font-size: 24px; line-height: 1.25; color: #6f5a4f; margin: 2px 0 20px; }
-  #openBtn { position: relative; overflow: hidden; padding: 11px 32px; background: #7c6a60; color: #fff; font-family: var(--ebg); font-size: 18px; font-weight: 600; letter-spacing: 0; box-shadow: 0 4px 14px rgba(124,106,96,.35); }
-  #openBtn .shine { position: absolute; top: 0; left: -100%; width: 32px; height: 100%; pointer-events: none; background: linear-gradient(90deg, transparent, rgba(255,255,255,.4), transparent); animation: shine 3s ease-in-out infinite; }
-  .falls { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
-  .falls svg { position: absolute; top: -30px; width: 1em; height: 1em; opacity: 0; animation: ambient-fall ease-in-out infinite; }
-
-  /* ---------- Hero ---------- */
-  .hero { display: flex; flex-direction: column; align-items: center; padding: 48px 16px 72px; text-align: center; }
-  .eyebrow { font-family: var(--corm); font-weight: 600; text-transform: uppercase; letter-spacing: .16em; font-size: 13px; color: var(--brown-3); }
-  .names { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 12px; }
-  .names span { font-family: var(--tnr); font-style: italic; font-size: clamp(30px, 8.4vw, 37px); color: var(--brown-3); }
-  .names .amp { font-family: var(--naut); font-style: normal; font-size: 44px; line-height: 1; color: var(--brown-2); }
-  /* Khung polaroid (ảnh khung có sẵn băng dính + dấu sáp), ảnh cưới nằm dưới khung */
-  .frame { position: relative; z-index: 1; width: 88%; max-width: 400px; aspect-ratio: 1094 / 1554; margin-top: 24px; }
-  .frame-photo { position: absolute; z-index: 1; left: 11.5%; top: 8%; width: 72%; height: 77%; overflow: hidden; background: #fff; transform: rotate(-4.78deg); }
-  .frame-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
-  .frame-img { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; max-width: none; pointer-events: none; filter: drop-shadow(4px 4px 4px rgba(0,0,0,.2)); }
-  .frame .deco { z-index: 3; left: -5%; bottom: -6%; width: 34%; }
-
-  /* ---------- Thông tin lễ cưới ---------- */
-  .parents { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0 14px; width: 100%; }
-  .par { display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 12px; min-width: 0; }
-  .par b { font-weight: 600; color: var(--brown); }
-  .par small { margin-top: 4px; font-size: 10px; line-height: 1.3; color: var(--brown-2); }
-  .par-line { width: 1px; height: 50px; align-self: center; background: #7c6a6055; }
-  .announce { font-size: 16px; white-space: pre-line; }
-  .couple { display: flex; flex-direction: column; align-items: center; gap: 10px; }
-  .pn h3 { font-family: var(--ebg); font-weight: 400; font-size: 43px; line-height: 1.2; white-space: nowrap; }
-  .pn div { font-family: var(--corm); font-weight: 600; text-transform: uppercase; letter-spacing: .14em; font-size: 10px; color: var(--brown-2); }
-  .couple .amp { font-family: var(--madi); font-size: 38px; line-height: 1; }
-  /* Thiệp nhà gái: ghi tên cô dâu & bố mẹ cô dâu trước */
-  .bride-first .groom, .bride-first .par.trai { order: 1; }
-  .bride-first .bride, .bride-first .par.gai { order: -1; }
-  .ev-title { font-size: 16px; color: var(--brown-2); text-transform: uppercase; white-space: pre-line; }
-  .ev-time { font-size: 24px; }
-  .date-row { display: flex; align-items: center; gap: 22px; }
-  .date-row .s { font-size: 12px; text-transform: uppercase; }
-  .date-row .s:first-child { text-align: right; }
-  .date-row .d { font-size: 32px; line-height: 1; }
-  .date-row .bar { width: 1.5px; height: 24px; background: #7c6a6066; }
-  .year { font-size: 18px; margin-top: -12px; }
-  .lunar { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--brown-2); margin-top: -8px; }
-  .guest-line { font-size: 14px; color: var(--brown-2); }
-  .guest-line b { display: block; font-family: var(--naut); font-weight: 700; font-size: 34px; line-height: 1.2; color: var(--brown); margin: 2px 0; }
-  .twin { display: flex; gap: 40px; }
-  .twin div { display: flex; flex-direction: column; align-items: center; }
-  .twin span { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--brown-2); }
-  .twin b { font-weight: 500; font-size: 18px; margin-top: 2px; }
-  .countdown { font-size: 15px; }
-  .countdown b { font-weight: 400; font-size: 20px; }
-
-  /* Lịch */
-  .cal { width: 280px; border-radius: 10px; padding: 4px 16px 14px; background: var(--brown); color: var(--light); }
-  .cal-title { font-family: var(--naut); font-size: 26px; padding: 6px 0; border-bottom: 1px solid rgba(222,217,215,.27); }
-  .cal-dow, .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); }
-  .cal-dow { border-bottom: 2px solid var(--light); font-size: 10px; opacity: .65; padding: 6px 0; font-family: var(--tnr); }
-  .cal-dow div { opacity: .9; }
-  .cal-grid { padding-top: 8px; row-gap: 2px; }
-  .cal-grid div { height: 30px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-family: var(--tnr); position: relative; }
-  .cal-grid .on { color: #333; font-weight: 700; font-size: 11px; }
-  .cal-grid .on svg { position: absolute; width: 28px; height: 26px; left: 50%; top: 50%; transform: translate(-50%, -50%); animation: heartbeat 2.6s ease-in-out infinite; filter: drop-shadow(0 2px 2px rgba(0,0,0,.3)); }
-  .cal-grid .on span { position: relative; }
-  .add-cal { font-family: var(--tnr); font-size: 14px; text-underline-offset: 4px; }
-
-  /* ---------- Album 3D ---------- */
-  .album { padding: 40px 0; text-align: center; }
-  .album .leafbg { right: -18%; top: -6%; width: 46%; transform: rotate(38deg); }
-  .flow { position: relative; height: 340px; margin: 20px auto 0; max-width: 380px; perspective: 1000px; touch-action: pan-y; }
-  .flow figure { position: absolute; left: 50%; top: 50%; height: 92%; aspect-ratio: 2/3; border-radius: 16px; overflow: hidden; cursor: pointer; box-shadow: 0 18px 30px -12px rgba(0,0,0,.35); transition: transform 1s ease-in-out, opacity 1s ease-in-out; }
-  .flow figure.cur { outline: 2px solid rgba(255,255,255,.5); }
-  .flow img { width: 100%; height: 100%; object-fit: cover; }
-  .flow-count { margin-top: 12px; font-size: 14px; opacity: .6; font-variant-numeric: tabular-nums; }
-  .flow-nav { display: none; position: absolute; top: 50%; transform: translateY(-50%); z-index: 200; width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(246,234,221,.75); color: var(--brown); font-size: 20px; cursor: pointer; }
-  .flow-nav.prev { left: 0; } .flow-nav.next { right: 0; }
-
-  .lightbox { position: fixed; inset: 0; z-index: 200; background: rgba(20,16,14,.92); display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: opacity .4s, visibility .4s; }
-  .lightbox.open { opacity: 1; visibility: visible; }
-  .lightbox img { max-width: 90vw; max-height: 84svh; object-fit: contain; border-radius: 14px; animation: zoomIn .45s ease; }
-  .lb-btn { position: absolute; background: none; border: 0; color: #fff; font-size: 2.2rem; cursor: pointer; padding: 16px; opacity: .8; }
-  .lb-btn:hover { opacity: 1; }
-  .lb-close { top: 6px; right: 10px; }
-  .lb-prev { left: 4px; top: 50%; transform: translateY(-50%); }
-  .lb-next { right: 4px; top: 50%; transform: translateY(-50%); }
-  .lb-count { position: absolute; top: 18px; left: 18px; color: #fff; font-size: .85rem; background: rgba(0,0,0,.4); padding: 3px 12px; border-radius: 999px; }
-
-  /* ---------- Địa điểm ---------- */
-  .venue { display: flex; flex-direction: column; align-items: center; padding: 40px 24px 32px; text-align: center; }
-  .venue h3 { font-size: 16px; }
-  .venue .place { margin-top: 8px; font-size: 15px; }
-  .venue .addr { max-width: 280px; font-size: 12px; line-height: 1.6; color: var(--brown-2); }
-  .venue .housebg { z-index: -1; } /* nằm dưới bản đồ; không đặt z-index cho iframe vì Google Maps sẽ không tải */
-  .venue iframe { width: 100%; max-width: 338px; height: 268px; margin-top: 14px; border: 0; border-radius: 15px; box-shadow: 4px 4px 8px rgba(0,0,0,.12); }
-  .dir { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; font-weight: 600; font-size: 14px; color: var(--brown-2); text-decoration: none; }
-  .dir svg { width: 16px; height: 16px; }
-
-  /* ---------- Dress code ---------- */
-  .dress { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 32px 24px 40px; }
-  .dress p { font-family: var(--tnr); font-size: 14px; color: var(--brown-2); margin-top: -12px; }
-  .dots { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
-  .dots i { width: 40px; height: 40px; border-radius: 50%; box-shadow: 0 3px 6px rgba(0,0,0,.15); }
-
-  /* ---------- Lịch trình ---------- */
-  .timeline { position: relative; display: grid; grid-template-columns: minmax(0,1fr) 16px minmax(0,1fr); gap: 32px 24px; align-items: center; width: 100%; max-width: 460px; margin: 4px auto 0; list-style: none; font-family: var(--tnr); }
-  .timeline::before { content: ''; position: absolute; left: 50%; top: 10px; bottom: 10px; width: 1px; transform: translateX(-50%); background: #7c6a6066; }
-  .timeline li { display: contents; }
-  .timeline .t { position: relative; text-align: right; font-size: 16px; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
-  .timeline .tw { position: relative; display: inline-block; }
-  .timeline .ico { position: absolute; top: 50%; right: 100%; margin-right: 30px; width: 36px; height: 36px; max-width: none; object-fit: contain; transform: translateY(-50%); }
-  .timeline .dot { justify-self: center; position: relative; width: 10px; height: 10px; border-radius: 50%; background: var(--brown); box-shadow: 0 0 0 3px #7c6a6022; }
-  .timeline .l { text-align: left; font-size: 14px; color: var(--brown-2); }
-
-  /* ---------- Sổ lưu bút ---------- */
-  .guestbook { padding: 40px 0 24px; }
-  .guestbook .leafbg { left: -14%; top: -2%; width: 44%; transform: rotate(38deg); }
-  /* Tờ giấy viết lời chúc (ảnh có sẵn cành lá ở góc) */
-  .note { position: relative; width: 100%; max-width: 650px; aspect-ratio: 1405 / 1033; margin: 0 auto; padding: 7% 17% 9%; display: flex; flex-direction: column; justify-content: center; background: url('imageLayout/paper-note.webp') center / contain no-repeat; filter: drop-shadow(4px 4px 4px rgba(0,0,0,.25)); }
-  .note form { width: 100%; max-width: 400px; margin: 0 auto; }
-  .note .field { margin-bottom: 8px; padding: 8px 12px; font-size: 14px; }
-  .note textarea.field { height: 60px; }
-  .field { width: 100%; padding: 11px 14px; margin-bottom: 12px; border: 1px solid var(--brown); border-radius: 8px; background: transparent; color: var(--brown); font-family: var(--tnr); font-size: 15px; outline: none; }
-  .field::placeholder { color: #7c6a6099; }
-  textarea.field { resize: none; height: 96px; }
-  .gb-foot { display: flex; justify-content: flex-end; }
-  .wish-list { width: 90%; max-width: 440px; max-height: 440px; margin: 28px auto 0; padding-right: 6px; overflow-y: auto; font-family: var(--tnr); }
-  .wish { padding: 14px 16px; margin-bottom: 12px; border: 1px solid #7c6a6055; border-radius: 8px; background: rgba(255,255,255,.55); font-size: 14px; animation: fadeUp .6s ease both; }
-  .wish header { display: flex; justify-content: space-between; gap: 10px; }
-  .wish header b { font-weight: 700; }
-  .wish header span { font-size: 12px; opacity: .7; white-space: nowrap; }
-  .wish p { margin-top: 6px; line-height: 1.6; }
-  .wish-empty { text-align: center; color: var(--brown-2); font-size: 14px; }
-
-  /* ---------- Hộp quà ---------- */
-  .gift { display: flex; flex-direction: column; align-items: center; padding: 32px 24px 40px; }
-  /* Hai phong bì xếp chồng như demo */
-  .env-btn { position: relative; width: 214px; height: 305px; border: 0; background: none; cursor: pointer; }
-  .env-box { position: absolute; left: 30px; bottom: 48px; width: 154px; height: 223px; }
-  .env { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: contain; object-position: center bottom; transform-origin: 50% 100%; pointer-events: none; transition: transform .5s ease; }
-  .env.back { z-index: 1; transform: translateX(20%) translateY(-10%) scale(-.8, .8) rotate(-15deg); filter: drop-shadow(0 8px 14px rgba(0,0,0,.18)); }
-  .env.front { z-index: 2; transform: rotate(-10deg); filter: drop-shadow(0 10px 18px rgba(0,0,0,.22)); }
-  .env-btn:hover .env.front { transform: rotate(-6deg) translateY(-8px); }
-  .env-shadow { position: absolute; z-index: 0; left: 50%; bottom: -6px; width: 102px; height: 11px; margin-left: -51px; border-radius: 50%; background: rgba(0,0,0,.45); filter: blur(4px); }
-  .spark { z-index: 3; }
-  .spark { position: absolute; color: var(--brown-2); animation: twinkle 2.2s ease-in-out infinite; }
-  .env-hint { position: absolute; left: 0; right: 0; bottom: 0; font-size: 12px; font-weight: 500; color: var(--brown); animation: blink 2s ease-in-out infinite; }
-
-  /* ---------- Hộp thoại ---------- */
-  dialog { width: min(92vw, 460px); max-height: 90vh; margin: auto; padding: 0; border: 0; border-radius: 14px; overflow-y: auto; background: var(--bg); color: var(--brown); font-family: var(--tnr); }
-  dialog::backdrop { background: rgba(30,22,18,.55); }
-  .dlg-head { position: relative; padding: 20px 44px; text-align: center; background: var(--brown); }
-  .dlg-head .h { color: #fff; text-shadow: 1px 1px 2px rgba(0,0,0,.2); }
-  .dlg-x { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); width: 32px; height: 32px; border: 0; border-radius: 50%; background: none; color: rgba(255,255,255,.85); font-size: 20px; cursor: pointer; }
-  .dlg-x:hover { background: rgba(255,255,255,.18); }
-  .dlg-body { padding: 22px 20px 26px; }
-  .dlg-body label { display: block; margin: 4px 0 6px; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--brown-2); }
-  .dlg-body .pill { width: 100%; margin-top: 6px; }
-  .thanks { display: none; text-align: center; font-size: 17px; line-height: 1.7; padding: 16px 0; }
-  .qrs { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; text-align: center; }
-  .qrs h4 { min-height: 2.4em; font-size: 12px; font-weight: 500; }
-  .qr { aspect-ratio: 1; padding: 8px; margin: 6px 0 8px; display: flex; align-items: center; justify-content: center; border: 2px solid #7c6a6020; border-radius: 12px; background: #fff; box-shadow: 0 6px 14px rgba(0,0,0,.1); font-size: 11px; color: var(--brown-2); }
-  .qr img { width: 100%; height: 100%; object-fit: contain; }
-  .qrs p { font-size: 11px; line-height: 1.5; }
-  .copy { margin-top: 6px; padding: 4px 12px; border: 0; border-radius: 999px; background: #7c6a6018; color: var(--brown); font-size: 11px; cursor: pointer; }
-  .copy:hover { background: #7c6a6030; }
-
-  footer { padding: 8px 24px 44px; text-align: center; font-family: var(--tnr); font-size: 13px; }
-  footer .sig { display: block; margin-top: 10px; font-family: var(--naut); font-size: 30px; color: var(--brown-2); }
-
-  /* ---------- Nút nhạc ---------- */
-  /* Đĩa than in ảnh cưới: quay khi phát nhạc, dừng đúng góc khi tạm dừng */
-  #music { position: fixed; right: 16px; bottom: 16px; z-index: 50; width: 58px; height: 58px; padding: 0; border: 0; border-radius: 50%; background: #2b2420; cursor: pointer; box-shadow: 0 6px 16px rgba(0,0,0,.28); }
-  #music.playing { animation: music-pulse 2.2s ease-out infinite; }
-  @keyframes music-pulse { 0% { box-shadow: 0 6px 16px rgba(0,0,0,.28), 0 0 0 0 rgba(124,106,96,.5); } 70%, 100% { box-shadow: 0 6px 16px rgba(0,0,0,.28), 0 0 0 14px rgba(124,106,96,0); } }
-  #music .disc { position: absolute; inset: 0; border: 3px solid #2b2420; border-radius: 50%; background: url('images/4.jpg') center 30% / cover; animation: spin 6s linear infinite; animation-play-state: paused; }
-  #music.playing .disc { animation-play-state: running; }
-  #music .disc::before { content: ''; position: absolute; inset: 0; border-radius: 50%; background: repeating-radial-gradient(circle, transparent 0 2px, rgba(0,0,0,.13) 2.5px 3px), radial-gradient(circle at 30% 25%, rgba(255,255,255,.35), transparent 45%); }
-  #music .disc::after { content: ''; position: absolute; left: 50%; top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--bg); box-shadow: 0 0 0 3px #2b2420, inset 0 1px 2px rgba(0,0,0,.4); }
-
-  @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
-  @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
-  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(124,106,96,.45); } 70%, 100% { box-shadow: 0 0 0 12px rgba(124,106,96,0); } }
-  @keyframes heartbeat { 0%, 60%, 100% { transform: translate(-50%, -50%) scale(1); } 15% { transform: translate(-50%, -50%) scale(1.12); } 30% { transform: translate(-50%, -50%) scale(.96); } 45% { transform: translate(-50%, -50%) scale(1.06); } }
-  @keyframes twinkle { 0%, 100% { opacity: .25; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.1); } }
-  @keyframes blink { 50% { opacity: .45; } }
-  @keyframes zoomIn { from { transform: scale(.92); opacity: 0; } to { transform: none; opacity: 1; } }
-  @keyframes spin { to { transform: rotate(360deg); } }
-  /* Hiệu ứng mở thiệp */
-  @keyframes ambient-fall { 0% { transform: translateY(-8vh) translateX(0) rotate(0); opacity: 0; } 10% { opacity: .5; } 50% { transform: translateY(48vh) translateX(var(--sway, 20px)) rotate(180deg); opacity: .6; } 92% { opacity: .45; } 100% { transform: translateY(105vh) translateX(0) rotate(360deg); opacity: 0; } }
-  @keyframes seal-pulse { 0%, 100% { transform: translate(-50%, -50%) scale(1); box-shadow: 0 4px 20px rgba(124,106,96,.5), inset 0 2px 4px rgba(255,255,255,.3), inset 0 -3px 6px rgba(0,0,0,.22); } 50% { transform: translate(-50%, -50%) scale(1.06); box-shadow: 0 6px 35px rgba(124,106,96,.5), inset 0 2px 4px rgba(255,255,255,.3), inset 0 -3px 6px rgba(0,0,0,.22); } }
-  @keyframes seal-glow { 0% { transform: translate(-50%, -50%) scale(1); filter: brightness(1); box-shadow: 0 4px 20px rgba(124,106,96,.5), inset 0 2px 4px rgba(255,255,255,.3), inset 0 -3px 6px rgba(0,0,0,.22); } 35% { transform: translate(-50%, -50%) scale(1.28); filter: brightness(1.3); box-shadow: 0 0 34px 12px rgba(255,226,180,.85), inset 0 2px 4px rgba(255,255,255,.4), inset 0 -3px 6px rgba(0,0,0,.18); } 100% { transform: translate(-50%, -50%) scale(1.12); filter: brightness(1.1); box-shadow: 0 0 20px 5px rgba(255,226,180,.5), inset 0 2px 4px rgba(255,255,255,.3), inset 0 -3px 6px rgba(0,0,0,.22); } }
-  @keyframes seal-flash { 0% { transform: translate(-50%, -50%) scale(.3); opacity: 0; } 20% { opacity: .8; } 100% { transform: translate(-50%, -50%) scale(5); opacity: 0; } }
-  @keyframes seal-ring { 0% { transform: translate(-50%, -50%) scale(.8); opacity: .8; } 100% { transform: translate(-50%, -50%) scale(3); opacity: 0; } }
-  @keyframes heroZoom { from { transform: scale(1.06); } to { transform: none; } }
-  @keyframes eyebrowIn { from { opacity: 0; letter-spacing: .5em; filter: blur(4px); } to { opacity: 1; letter-spacing: .16em; filter: none; } }
-  @keyframes slideL { from { opacity: 0; transform: translateX(-48px); filter: blur(8px); } to { opacity: 1; transform: none; filter: none; } }
-  @keyframes slideR { from { opacity: 0; transform: translateX(48px); filter: blur(8px); } to { opacity: 1; transform: none; filter: none; } }
-  @keyframes ampPop { from { opacity: 0; transform: scale(.3) rotate(-25deg); } to { opacity: 1; transform: none; } }
-  @keyframes frameIn { from { opacity: 0; transform: translateY(70px) rotate(5deg) scale(.92); } to { opacity: 1; transform: none; } }
-  @keyframes particle-burst { 0% { opacity: 0; transform: translate(-50%, -50%) scale(0) rotate(0); } 15% { opacity: 1; transform: translate(-50%, -50%) scale(1.3) rotate(var(--rot-start, 15deg)); } 100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(.6) rotate(var(--rot-end, 180deg)); } }
-  @keyframes envelope-away { 0% { transform: translateY(0) rotate(0); opacity: 1; } 15% { transform: translateY(12px) rotate(.5deg) scale(.98); opacity: 1; } 100% { transform: translateY(-120vh) rotate(-3deg) scale(.9); opacity: 0; } }
-  @keyframes shine { 0% { left: -100%; } 50%, 100% { left: 100%; } }
-
-  /* ---------- Màn hình lớn ---------- */
-  @media (min-width: 768px) {
-    .page { max-width: 720px; border-left: 1px solid #7c6a6022; border-right: 1px solid #7c6a6022; }
-    .eyebrow { font-size: 16px; }
-    .names span { font-size: 46px; }
-    .names .amp { font-size: 56px; }
-    .frame { max-width: 520px; }
-    .card-wrap { max-width: 560px; }
-    .announce, .ev-title { font-size: 20px; }
-    .ev-time { font-size: 30px; }
-    .date-row .s { font-size: 16px; }
-    .date-row .d { font-size: 40px; }
-    .year { font-size: 24px; }
-    .cal { width: 330px; }
-    .cal-grid div { height: 34px; font-size: 13px; }
-    .flow { height: 520px; max-width: 600px; }
-    .flow-nav { display: block; }
-    .venue iframe { max-width: 560px; height: 380px; }
-    .venue .addr { max-width: 440px; font-size: 14px; }
-    .dots i { width: 48px; height: 48px; }
-    textarea.field, .note textarea.field { height: 130px; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { animation: none !important; transition: none !important; }
-    .reveal { opacity: 1; transform: none; }
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Cormorant+Garamond:wght@500;600;700&family=Oranienbaum&family=Great+Vibes&family=Dancing+Script:wght@500;600&family=Allura&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  // Thiệp thiết kế trên khung 420px, phóng to/thu nhỏ vừa màn hình (giống LadiPage)
+  (function () {
+    var r = document.documentElement;
+    r.className = r.className.replace('no-js', 'js');
+    function fit() {
+      var w = r.clientWidth, h = window.innerHeight;
+      r.style.setProperty('--z', Math.min(w, 480) / 420);
+      r.style.setProperty('--zc', Math.min(w / 420, h / 765, 1.25));
+      r.style.setProperty('--zd', Math.min(w * 0.94 / 420, h * 0.92 / 480, 1.1));
+    }
+    fit();
+    window.addEventListener('resize', fit);
+  })();
+</script>
 </head>
 <body class="locked">
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="heart" viewBox="0 0 24 24"><path fill="#f3ede8" d="M12 21.2c-.3 0-.6-.1-.8-.3C5.6 16.1 2 12.9 2 8.6 2 5.5 4.4 3.2 7.4 3.2c1.8 0 3.5.9 4.6 2.3 1.1-1.4 2.8-2.3 4.6-2.3 3 0 5.4 2.3 5.4 5.4 0 4.3-3.6 7.5-9.2 12.3-.2.2-.5.3-.8.3z"/></symbol>
-    <symbol id="heartC" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></symbol>
-    <symbol id="spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C12.6 7 17 11.4 24 12 17 12.6 12.6 17 12 24 11.4 17 7 12.6 0 12 7 11.4 11.4 7 12 0Z"/></symbol>
-    <symbol id="leaf" viewBox="0 0 24 24"><path fill="currentColor" d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z"/></symbol>
-  </defs>
-</svg>
-
-<!-- Màn hình mở thiệp -->
-<div id="cover">
-  <div class="door l" aria-hidden="true"></div>
-  <div class="door r" aria-hidden="true"></div>
-  <div class="seam" aria-hidden="true"></div>
-  <div class="falls" id="falls" aria-hidden="true"></div>
-  <div class="burst" id="burst" aria-hidden="true"></div>
-  <div class="cover-env">
-    <div class="seal" id="seal" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#heartC"/></svg></div>
-    <div class="seal-flash" aria-hidden="true"></div>
-    <div class="seal-ring" aria-hidden="true"></div>
-    <div class="seal-ring r2" aria-hidden="true"></div>
-    <div class="cover-card">
-      <img class="cg l" src="imageLayout/flower2-decoration.webp" alt="">
-      <img class="cg r" src="imageLayout/flower2-decoration.webp" alt="">
-      <div class="cover-glow"></div>
-      <div class="cover-names">Duy Tín<i>&amp;</i>Thu Hằng</div>
-      <div class="cover-div">❦</div>
-      <div class="cover-date">27 &amp; 28 tháng 12, 2026</div>
-      <div class="cover-invite">Thân Mời</div>
-      <div class="cover-guest" id="coverGuest">Quý khách</div>
-      <button class="pill" id="openBtn">Mở thiệp<span class="shine"></span></button>
-    </div>
+<!-- ============ MÀN HÌNH MỞ THIỆP ============ -->
+<!-- Chạm vào bất kỳ đâu để mở: màn hình phủ trắng rồi hiện thiệp -->
+<div id="cover" role="button" tabindex="0" aria-label="Mở thiệp">
+  <div class="cover-bg"></div>
+  <div class="cover-stage">
+    <p class="a cv-invite" style="left:20px;top:91px;width:380px">Trân trọng kính mời</p>
+    <p class="a cv-guest" id="coverGuest" style="left:10px;top:130px;width:400px">Quý khách</p>
+    <img class="a cv-env" src="imageLayout/fwf-20260824203514-hvfda.png" alt="" style="left:42.3px;top:237.2px;width:347px;height:226.1px">
+    <img class="a cv-bq-l" src="imageLayout/group-4-copyd-20260824201522-rmr0p.png" alt="" style="left:-5px;top:173.9px;width:133.1px;height:255.4px">
+    <img class="a cv-bq-r" src="imageLayout/group-5-copy-20260824202453-jngkz.png" alt="" style="left:275.4px;top:327.7px;width:144.6px;height:310.6px">
+    <img class="a cv-seal" src="imageLayout/thiep-thanh-dat-element_0030_4-20251010171938-qfleq.png" alt="" style="left:184.1px;top:358px;width:53.9px;height:63.9px">
+    <img class="a cv-hand" src="imageLayout/fff-20250420034256-byv87.png" alt="" style="left:204.9px;top:382.4px;width:60px;height:60.7px">
+    <p class="a cv-date" id="cvDate" style="left:10px;top:517.7px;width:400px">27 &amp; 28.12.2026</p>
   </div>
+  <div class="cover-white"></div>
 </div>
 
-<button id="music" aria-label="Bật/tắt nhạc" hidden>
-  <span class="disc"></span>
-</button>
-<!-- Nhạc nền: đổi file trong thư mục music/ thì sửa src ở đây; nếu không tải được file, nút nhạc sẽ tự ẩn -->
-<audio id="audio" src="music/I%20Do%20-%20911.mp3" loop preload="auto"></audio>
+<button id="music" type="button" aria-label="Bật/tắt nhạc" hidden><span class="disc"></span></button>
+<!-- Nhạc nền: đổi file trong thư mục music/ thì sửa src ở đây; không tải được file thì nút nhạc tự ẩn -->
+<audio id="audio" src="music/Ordinary%20(Wedding%20Version).mp3" loop preload="auto"></audio>
 
-<div class="page" id="page">
+<main class="page" id="page">
 
-  <!-- Hero -->
-  <header class="hero">
-    <img class="leafbg" src="imageLayout/leaf-background.webp" alt="" style="left:-24%;top:2%;width:52%;opacity:.12">
-    <img class="housebg" src="imageLayout/house-background.webp" alt="" style="top:30%;width:130%">
-    <p class="eyebrow">The Wedding Of</p>
-    <div class="names"><span>Duy Tín</span><span class="amp">&amp;</span><span>Thu Hằng</span></div>
-    <div class="frame">
-      <div class="frame-photo"><img src="images/4.jpg" alt="Duy Tín và Thu Hằng"></div>
-      <img class="frame-img" src="imageLayout/frame-avatar.webp" alt="">
-      <span class="deco"><img src="imageLayout/flower2-decoration.webp" alt=""></span>
-    </div>
-  </header>
+  <!-- ============ 1. HERO: phong bì + thiệp ============ -->
+  <section class="sec hero" style="height:757px">
+    <img class="a" src="imageLayout/vector-smart-object-20260823154006-exf34.png" alt="" style="left:0;top:0;width:420px;height:215px">
+    <div class="a" style="left:-220px;top:466px;width:350px;height:148px"><img src="imageLayout/layer-0-20260824205834-vvvjj.png" alt="" style="transform:rotate(-42deg)"></div>
+    <div class="a" style="left:273px;top:142px;width:386px;height:164px"><img src="imageLayout/layer-0-20260824205834-vvvjj.png" alt="" style="transform:rotate(-39deg)"></div>
 
-  <!-- Thông tin lễ cưới -->
-  <section class="card-wrap reveal">
-    <span class="deco" style="left:-16%;top:33%;width:28%;animation-duration:6s;animation-delay:.3s"><img src="imageLayout/leaf-background.webp" alt="" style="transform:rotate(10.57deg)"></span>
-    <span class="deco flip" style="right:-17%;bottom:-6%;width:32%;animation-duration:5.5s;animation-delay:.6s"><img src="imageLayout/flower2-decoration.webp" alt=""></span>
-    <div class="card">
-      <div class="stack" id="infoCard">
-        <h2 class="h">Thông tin lễ cưới</h2>
-        <div class="parents">
-          <div class="par trai">
-            <span class="muted">Nhà Trai</span>
-            <!-- <b>Ông Nguyễn Duy Lễ</b> -->
-            <b>Bà Công Thị Tuyết</b>
-            <small>Số 06 ngách 79/45, Cụm 1 Tân Lập, Xã Ô Diên, TP.Hà Nội</small>
-          </div>
-          <div class="par-line"></div>
-          <div class="par gai">
-            <span class="muted">Nhà Gái</span>
-            <b>Ông Trần Xuân Đại</b>
-            <b>Bà Ngô Thị Lan (Phượng)</b>
-            <small>Số 80, đường Phan Xích Tân Hội, Xã Ô Diên , TP.Hà Nội</small>
-          </div>
+    <!-- Phong bì (mặt sau) -->
+    <img class="a shadow" src="imageLayout/chatgpt-image-aug-25-2026-03_34_25-am-20260824203725-tcwup.png" alt="" style="left:41px;top:158px;width:344px;height:392px">
+
+    <!-- Thiệp trượt lên khỏi phong bì -->
+    <div class="a" style="left:60px;top:0;width:330px;height:520px;overflow:hidden">
+      <div class="a hx rise hero-card" style="left:54.6px;top:127px;width:241px;height:353px">
+        <img class="fill" src="imageLayout/chatgpt-image-aug-23-2026-12_53_23-am-20260823155052-kgay1.png" alt="">
+        <p class="a hc-std" style="left:54px;top:57px;width:133px">save the date</p>
+        <div class="a hc-date" style="left:0;top:73px;width:241px"><span id="hcDay">27<small>&amp;</small>28</span><i></i><span id="hcMon">12</span><i></i><span id="hcYear">2026</span></div>
+        <div class="a hc-names" style="left:10.7px;top:108px;width:220px">
+          <span>Duy Tín</span><small>&amp;</small><span>Thu Hằng</span>
         </div>
-        <div class="announce">TRÂN TRỌNG BÁO TIN
-LỄ THÀNH HÔN CỦA CON CHÚNG TÔI</div>
-        <div class="couple">
-          <div class="pn groom"><h3>Duy Tín</h3>
-            <!-- <div>Trưởng Nam</div> -->
-          </div>
-          <div class="amp">&amp;</div>
-          <div class="pn bride"><h3>Thu Hằng</h3>
-            <!-- <div>Trưởng Nữ</div> -->
-          </div>
-        </div>
-        <div class="ev-title" id="ceTitle"></div>
-        <div class="ev-title" style="margin-top:-16px">Vào lúc</div>
-        <div class="ev-time" id="ce-time"></div>
-        <div class="date-row"><span class="s" id="ce-wd"></span><i class="bar"></i><span class="d" id="ce-day"></span><i class="bar"></i><span class="s" id="ce-mon"></span></div>
-        <div class="year" id="ce-year"></div>
-        <div class="lunar" id="ce-lunar"></div>
       </div>
     </div>
-  </section>
 
-  <!-- Album -->
-  <section class="album reveal">
-    <img class="leafbg" src="imageLayout/leaf-background.webp" alt="">
-    <h2 class="h">Album ảnh</h2>
-    <div class="flow" id="flow">
-      <button class="flow-nav prev" id="flowPrev" aria-label="Ảnh trước">&#8249;</button>
-      <button class="flow-nav next" id="flowNext" aria-label="Ảnh sau">&#8250;</button>
-      <figure><img src="images/1.jpg" alt="Ảnh cưới 1"></figure>
-      <figure><img src="images/2.jpg" alt="Ảnh cưới 2" loading="lazy"></figure>
-      <figure><img src="images/5.jpg" alt="Ảnh cưới 3" loading="lazy"></figure>
-      <figure><img src="images/3.jpg" alt="Ảnh cưới 4" loading="lazy"></figure>
-      <figure><img src="images/7.jpg" alt="Ảnh cưới 5" loading="lazy"></figure>
-      <figure><img src="images/4.jpg" alt="Ảnh cưới 6" loading="lazy"></figure>
-      <figure><img src="images/6.jpg" alt="Ảnh cưới 7" loading="lazy"></figure>
-      <figure><img src="images/8.jpg" alt="Ảnh cưới 8" loading="lazy"></figure>
-    </div>
-    <div class="flow-count" id="flowCount"></div>
-  </section>
+    <div class="a hx fade" style="left:58.6px;top:148px;width:111px;height:213px;--d:1s"><img class="sway" src="imageLayout/group-4-copyd-20260824201522-rmr0p.png" alt=""></div>
+    <img class="a hx fade" src="imageLayout/elm_0001s_0004_chatgpt-image-aug-23-2026-12_14_54-am-20260823154102-e9stc.png" alt="" style="left:164px;top:337px;width:162px;height:107px;--d:1.2s">
 
-  <div class="lightbox" id="lightbox" role="dialog" aria-label="Xem ảnh">
-    <button class="lb-btn lb-close" id="lbClose" aria-label="Đóng">&times;</button>
-    <button class="lb-btn lb-prev" id="lbPrev" aria-label="Ảnh trước">&#8249;</button>
-    <img id="lbImg" alt="">
-    <button class="lb-btn lb-next" id="lbNext" aria-label="Ảnh sau">&#8250;</button>
-    <div class="lb-count" id="lbCount"></div>
-  </div>
-
-  <!-- Thông tin tiệc cưới -->
-  <section class="card-wrap reveal" style="margin-bottom:16px">
-    <span class="deco" style="left:-21%;bottom:-6%;width:32%;animation-duration:6s;animation-delay:.2s"><img src="imageLayout/flower2-decoration.webp" alt=""></span>
-    <span class="deco" style="right:-16%;top:15%;width:28%;animation-duration:5.5s;animation-delay:.9s"><img src="imageLayout/leaf-background.webp" alt="" style="transform:scaleY(-1) rotate(169.43deg)"></span>
-    <div class="card">
-      <div class="stack">
-        <h2 class="h">Thông tin tiệc cưới</h2>
-        <div class="guest-line">Trân trọng kính mời<b id="guestName">Quý khách</b>tới dự bữa tiệc chung vui cùng gia đình chúng tôi</div>
-        <div class="ev-title" style="color:var(--brown)">Tiệc cưới sẽ diễn ra vào lúc</div>
-        <div class="ev-time muted" id="pa-time"></div>
-        <div class="date-row"><span class="s" id="pa-wd"></span><i class="bar" style="background:var(--brown)"></i><span class="d" id="pa-day"></span><i class="bar" style="background:var(--brown)"></i><span class="s" id="pa-mon"></span></div>
-        <div class="year" id="pa-year"></div>
-        <div class="lunar" id="pa-lunar"></div>
-        <div class="twin" id="twin"></div>
-        <div>
-          <h3 class="muted" style="font-weight:400;font-size:18px">Cùng đếm ngược</h3>
-          <div class="countdown" id="countdown"></div>
-        </div>
-        <div class="cal">
-          <div class="cal-title" id="calTitle"></div>
-          <div class="cal-dow"><div>T2</div><div>T3</div><div>T4</div><div>T5</div><div>T6</div><div>T7</div><div>CN</div></div>
-          <div class="cal-grid" id="calGrid"></div>
-        </div>
-        <a class="add-cal" id="addCal" target="_blank" rel="noopener">Thêm vào lịch</a>
-        <button class="pill" id="rsvpOpen" type="button">XÁC NHẬN THAM DỰ</button>
+    <!-- Dải ảnh photobooth -->
+    <div class="a hx left" style="left:53px;top:206.5px;width:99px;height:248px;--d:1.3s">
+      <div class="strip">
+        <img src="images/prewedding/thumb/DSC_8756.jpg" alt="">
+        <img src="images/prewedding/thumb/DSC_7321.jpg" alt="">
+        <span>T &amp; H</span>
       </div>
     </div>
+
+    <!-- Phong bì (túi trước) + dấu sáp -->
+    <img class="a shadow" src="imageLayout/layer-2-20260824203725-c_gxn.png" alt="" style="left:42px;top:340px;width:342px;height:212px">
+    <img class="a hx zoom" src="imageLayout/thiep-thanh-dat-element_0030_4-20251010171938-qfleq.png" alt="" style="left:188.4px;top:411.7px;width:57.4px;height:68.2px;--d:.6s">
+
+    <p class="a fx up cd-title" style="left:40px;top:600px;width:340px">begins in...</p>
+    <div class="a fx up countdown" id="countdown" style="left:62px;top:632px;width:296px;--d:.2s">
+      <div><b>00</b><span>Ngày</span></div><i>:</i>
+      <div><b>00</b><span>Giờ</span></div><i>:</i>
+      <div><b>00</b><span>Phút</span></div><i>:</i>
+      <div><b>00</b><span>Giây</span></div>
+    </div>
+
+    <div class="a hx fade" style="left:279.7px;top:417px;width:144.6px;height:310.6px;--d:1.1s"><img class="sway r" src="imageLayout/group-5-copy-20260824202453-jngkz.png" alt=""></div>
   </section>
 
-  <!-- Địa điểm -->
-  <section class="venue reveal">
-    <img class="housebg" src="imageLayout/house-background.webp" alt="" style="top:-10%;width:135%">
-    <h3 class="h">Tiệc cưới sẽ tổ chức tại</h3>
-    <div class="place" id="paPlace"></div>
-    <div class="addr" id="paAddr"></div>
-    <iframe id="map" title="Bản đồ" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-    <a class="dir" id="dirLink" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
-      Chỉ đường
-    </a>
-  </section>
+  <!-- ============ 2. THÔNG TIN LỄ CƯỚI (Lễ Thành Hôn tại tư gia nhà trai) ============ -->
+  <section class="sec paper" style="height:820px">
+    <img class="a" src="imageLayout/vector-smart-object-20260823154006-exf34.png" alt="" style="left:0;top:0;width:420px;height:215px">
+    <div class="a" style="left:266px;top:130px;width:386px;height:164px"><img src="imageLayout/layer-0-20260824205834-vvvjj.png" alt="" style="transform:rotate(-60deg)"></div>
+    <div class="a" style="left:-195px;top:640px;width:386px;height:164px"><img src="imageLayout/layer-0-20260824205834-vvvjj.png" alt="" style="transform:rotate(-48deg)"></div>
 
-  <!-- Dress code -->
-  <section class="dress reveal">
-    <h2 class="h">Dress code</h2>
-    <p>Hãy diện đồ thật xinh và đến chung vui cùng chúng mình nhé!</p>
-    <div class="dots"><i style="background:#4a3f38"></i><i style="background:#7c6a60"></i><i style="background:#c9b29c"></i><i style="background:#f6eadd;box-shadow:0 3px 6px rgba(0,0,0,.15),inset 0 0 0 1.5px #7c6a6030"></i></div>
-  </section>
+    <div class="a fx up parents" style="left:0;top:58px;width:420px">
+      <div class="par l" id="parL"></div>
+      <i class="par-line"></i>
+      <div class="par r" id="parR"></div>
+    </div>
+    <p class="a fx up announce" style="left:20px;top:160px;width:380px;--d:.15s">Trân trọng báo tin<br>lễ thành hôn của con chúng tôi</p>
 
-  <!-- Lịch trình -->
-  <section class="card-wrap reveal" style="margin-bottom:16px">
-    <span class="deco flip" style="right:-17%;top:-13%;width:27%;animation-delay:.7s"><img src="imageLayout/flower2-decoration.webp" alt="" style="transform:scaleX(-1) rotate(-6.94deg)"></span>
-    <div class="card" style="padding:36px 24px">
-      <div class="stack">
-        <h2 class="h">Lịch trình ngày cưới</h2>
-        <ol class="timeline">
-          <li><span class="t">16:30</span><span class="dot"></span><span class="l">Đón khách</span></li>
-          <li><span class="t"><span class="tw"><img class="ico" src="imageLayout/gate.webp" alt="">17:00</span></span><span class="dot"></span><span class="l">Làm lễ &amp; khai tiệc</span></li>
-          <li><span class="t"><span class="tw"><img class="ico" src="imageLayout/cake.webp" alt="">18:00</span></span><span class="dot"></span><span class="l">Chụp ảnh cùng cô dâu chú rể</span></li>
-          <li><span class="t"><span class="tw"><img class="ico" src="imageLayout/water.webp" alt="">19:30</span></span><span class="dot"></span><span class="l">Giao lưu văn nghệ</span></li>
-        </ol>
+    <img class="a shadow-soft" src="imageLayout/chatgpt-image-aug-23-2026-12_53_23-am-20260823155052-kgay1.png" alt="" style="left:12px;top:215px;width:396px;height:580px">
+    <img class="a fx right" src="imageLayout/elm_0005_chatgpt-image-aug-23-2026-02_34_24-pm-20260823160303-g7qo5.png" alt="" style="left:205px;top:605px;width:215px;height:183px;--d:.4s">
+
+    <div class="a oval-in" style="left:62px;top:318px;width:296px">
+      <div class="fx zoom oi-names" id="oiNames"><span>Nguyễn Duy Tín</span><small>&amp;</small><span>Trần Thị Thu Hằng</span></div>
+      <p class="fx up oi-when"><span id="ceTitle">Hôn Lễ</span> được cử hành tại</p>
+      <p class="fx up ce-place" id="cePlace">Tư gia nhà trai</p>
+      <p class="fx up oi-at">Vào lúc</p>
+      <p class="fx up oi-time" id="ce-time">10:00</p>
+      <div class="fx up oi-date">
+        <div class="side"><span id="ce-wd">Thứ Hai</span></div>
+        <b id="ce-day">28</b>
+        <div class="side"><span id="ce-mon">Tháng 12</span></div>
       </div>
+      <p class="fx up oi-year" id="ce-year">2026</p>
+      <p class="fx up oi-lunar" id="ce-lunar"></p>
+      <a class="fx up oi-dir" id="ceDir" target="_blank" rel="noopener">
+        <img src="imageLayout/untitled-dfww-20250420125807-7viyy.png" alt="">
+        <span>Chỉ đường</span>
+      </a>
     </div>
   </section>
 
-  <!-- Sổ lưu bút -->
-  <section class="guestbook reveal">
-    <img class="leafbg" src="imageLayout/leaf-background.webp" alt="">
-    <div class="note">
-      <h2 class="h" style="margin-bottom:10px">Sổ lưu bút</h2>
-      <form id="gbForm">
-        <input class="field" id="gb-name" placeholder="Nhập tên*" maxlength="100" required>
-        <textarea class="field" id="gb-msg" placeholder="Nhập lời chúc*" maxlength="1000" required></textarea>
-        <div class="gb-foot"><button class="pill" type="submit">GỬI LỜI CHÚC</button></div>
-      </form>
+  <!-- ============ 3. WE ARE GETTING MARRIED ============ -->
+  <section class="sec photo" style="height:591px;background-image:url('images/prewedding/DSC_9173.jpg');background-position:center 30%">
+    <div class="a grad" style="left:0;top:333px;width:420px;height:258px"></div>
+    <p class="a fx up we-are" style="left:56px;top:430px;width:308px">We are</p>
+    <p class="a fx up getting" style="left:5px;top:452px;width:410px;--d:.25s">Getting Married</p>
+  </section>
+
+  <!-- ============ 4. THÔNG TIN TIỆC CƯỚI ============ -->
+  <section class="sec paper" style="height:1000px">
+    <img class="a" src="imageLayout/vector-smart-object-20260823154006-exf34.png" alt="" style="left:0;top:0;width:420px;height:215px">
+    <div class="a" style="left:266px;top:120px;width:386px;height:164px"><img src="imageLayout/layer-0-20260824205834-vvvjj.png" alt="" style="transform:rotate(-60deg)"></div>
+
+    <div class="a fx up invite" style="left:20px;top:56px;width:380px">
+      Trân trọng kính mời
+      <b id="guestName">Quý khách</b>
+      tới dự bữa tiệc chung vui cùng gia đình chúng tôi
     </div>
-    <div class="wish-list" id="wishList"><p class="wish-empty">Hãy là người đầu tiên gửi lời chúc nhé ♥</p></div>
+
+    <img class="a shadow-soft" src="imageLayout/chatgpt-image-aug-23-2026-12_53_23-am-20260823155052-kgay1.png" alt="" style="left:12px;top:160px;width:396px;height:580px">
+    <div class="a fx left" style="left:0;top:548px;width:215px;height:183px;--d:.4s"><img src="imageLayout/elm_0005_chatgpt-image-aug-23-2026-02_34_24-pm-20260823160303-g7qo5.png" alt="" style="transform:scaleX(-1)"></div>
+
+    <div class="a oval-in" style="left:62px;top:300px;width:296px">
+      <h3 class="fx zoom oi-title">Tiệc Cưới</h3>
+      <p class="fx up oi-at">Sẽ diễn ra vào lúc</p>
+      <p class="fx up oi-time" id="pa-time">17:00</p>
+      <div class="fx up oi-date">
+        <div class="side"><span id="pa-wd">Chủ Nhật</span></div>
+        <b id="pa-day">27</b>
+        <div class="side"><span id="pa-mon">Tháng 12</span></div>
+      </div>
+      <p class="fx up oi-year" id="pa-year">2026</p>
+      <p class="fx up oi-lunar" id="pa-lunar"></p>
+      <div class="fx up twin" id="twin"></div>
+    </div>
+
+    <div class="a venue" style="left:30px;top:758px;width:360px">
+      <p class="fx up oi-at">Tiệc cưới sẽ tổ chức tại</p>
+      <p class="fx up venue-place" id="paPlace"></p>
+      <p class="fx up oi-note" id="paNote" hidden></p>
+      <p class="fx up oi-addr" id="paAddr"></p>
+      <a class="fx up oi-dir" id="dirLink" target="_blank" rel="noopener">
+        <img src="imageLayout/untitled-dfww-20250420125807-7viyy.png" alt="">
+        <span>Chỉ đường</span>
+      </a>
+    </div>
+    <p class="a fx up welcome" style="left:20px;top:930px;width:380px">Hân hạnh được đón tiếp!</p>
   </section>
 
-  <!-- Hộp quà mừng -->
-  <section class="gift reveal">
-    <img class="housebg" src="imageLayout/house-background.webp" alt="" style="top:8%;width:140%">
-    <h2 class="h" style="margin-bottom:16px">Hộp quà mừng</h2>
-    <button class="env-btn" id="giftOpen" type="button" aria-label="Mở hộp quà mừng">
-      <span class="spark" style="top:6%;left:12%;font-size:17px">✦</span>
-      <span class="spark" style="top:14%;right:8%;font-size:12px;animation-delay:.5s">✦</span>
-      <span class="spark" style="top:34%;left:3%;font-size:11px;animation-delay:1s">✦</span>
-      <span class="spark" style="top:24%;right:3%;font-size:11px;animation-delay:1.5s">✦</span>
-      <span class="env-box">
-        <span class="env-shadow"></span>
-        <img class="env back" src="imageLayout/minimalism_brown.webp" alt="">
-        <img class="env front" src="imageLayout/minimalism_brown.webp" alt="">
-      </span>
-      <span class="env-hint">Nhấn để mở</span>
-    </button>
+  <!-- ============ 5. WHERE LOVE BEGINS ============ -->
+  <!-- Ảnh dọc: khung cao để thấy cả nắng phía trên và gương mặt cô dâu chú rể; chữ nằm trên phần váy đã phủ tối -->
+  <section class="sec photo" style="height:540px;background-image:url('images/prewedding/DSC_9500.jpg');background-position:center 85%">
+    <div class="a grad" style="left:0;top:300px;width:420px;height:240px"></div>
+    <p class="a fx left where" style="left:-10px;top:398px;width:366px">Where</p>
+    <p class="a fx right love-begins" style="left:83.5px;top:470px;width:297px;--d:.2s">Love Begins</p>
   </section>
 
-  <footer class="reveal">
-    Sự hiện diện của quý khách là niềm vinh hạnh của gia đình chúng tôi!
-    <span class="sig">Duy Tín &amp; Thu Hằng</span>
-  </footer>
-</div>
+  <!-- ============ 6. LỊCH TRÌNH + DRESS CODE ============ -->
+  <section class="sec paper" style="height:773px">
+    <div class="a" style="left:-195px;top:29px;width:348px;height:148px"><img src="imageLayout/layer-0-20260824205834-vvvjj.png" alt="" style="transform:rotate(125deg)"></div>
+    <div class="a" style="left:248px;top:658px;width:332px;height:141px"><img src="imageLayout/layer-0-20260824205834-vvvjj.png" alt="" style="transform:perspective(1000px) rotate(176deg) rotateX(180deg)"></div>
 
-<!-- Hộp thoại: xác nhận tham dự -->
-<dialog id="rsvpDlg">
-  <div class="dlg-head"><h2 class="h">Xác nhận tham dự</h2><button class="dlg-x" data-close aria-label="Đóng">&times;</button></div>
-  <div class="dlg-body">
-    <form id="rsvpForm">
-      <label for="f-name">Họ và tên</label>
-      <input class="field" id="f-name" required placeholder="Tên của bạn">
-      <label for="f-attend">Bạn sẽ đến chứ?</label>
-      <select class="field" id="f-attend">
+    <h2 class="a fx up script-title" style="left:20px;top:35px;width:380px">Timeline</h2>
+    <i class="a tl-line" style="left:209.5px;top:139px;height:404px"></i>
+
+    <div class="a fx right tl" style="left:0;top:180px;width:420px">
+      <img class="ico" src="images/icon-arch.svg" alt="" style="left:118px;top:-20px;width:70px;height:74px;filter:none">
+      <i class="dot" style="top:20px"></i>
+      <p class="txt r" style="left:232px;top:0"><b class="tm" data-off="-60">16:00</b>Đón khách</p>
+    </div>
+    <div class="a fx left tl" style="left:0;top:310px;width:420px">
+      <p class="txt l" style="left:0;top:0"><b class="tm" data-off="-30">16:30</b>Chụp ảnh kỉ niệm</p>
+      <i class="dot" style="top:20px"></i>
+      <img class="ico" src="imageLayout/element_0013_15-20251128150902-8jlgc.png" alt="" style="left:232px;top:-4px;width:86px;height:57px">
+    </div>
+    <div class="a fx right tl" style="left:0;top:440px;width:420px">
+      <img class="ico" src="imageLayout/element_0011_17-20251128150902-k7sz7.png" alt="" style="left:104px;top:-4px;width:86px;height:57px">
+      <i class="dot" style="top:20px"></i>
+      <p class="txt r" style="left:232px;top:0"><b class="tm" data-off="0">17:00</b>Khai tiệc</p>
+    </div>
+
+    <h2 class="a fx up script-title" style="left:20px;top:540px;width:380px">Dress code</h2>
+    <p class="a fx up dress-note" style="left:30px;top:615px;width:360px">Hãy diện đồ thật xinh và đến chung vui cùng chúng mình nhé!</p>
+    <div class="a dots" style="left:0;top:658px;width:420px">
+      <i class="fx zoom" style="background:#8BB8E8"></i>
+      <i class="fx zoom" style="background:#9BCB9B;--d:.15s"></i>
+      <i class="fx zoom" style="background:#F2A7C3;--d:.3s"></i>
+      <i class="fx zoom" style="background:#B9A1D9;--d:.45s"></i>
+    </div>
+  </section>
+
+  <!-- ============ 7. ẢNH TOÀN KHUNG ============ -->
+  <!-- Hai ảnh đen trắng xếp chồng trên nền giấy -->
+  <section class="sec paper" style="height:520px">
+    <div class="a" style="left:236px;top:-58px;width:332px;height:141px"><img src="imageLayout/layer-0-20260824205834-vvvjj.png" alt="" style="transform:rotate(-18deg)"></div>
+    <div class="a fx up ph duo" style="left:55px;top:44px;width:310px;height:210px;background-image:url('images/9.jpg');background-position:center 19%"></div>
+    <div class="a fx up ph duo" style="left:55px;top:266px;width:310px;height:210px;background-image:url('images/11.jpg');background-position:center 35%;--d:.2s"></div>
+  </section>
+
+  <!-- ============ 8. SAVE THE DATE + OUR STORY ============ -->
+  <section class="sec paper" style="height:1477px">
+    <img class="a" src="imageLayout/vector-smart-object-20260823154006-exf34.png" alt="" style="left:0;top:0;width:420px;height:215px">
+    <div class="a" style="left:-202px;top:558px;width:332px;height:141px"><img src="imageLayout/layer-0-20260824205834-vvvjj.png" alt="" style="transform:perspective(1000px) rotate(11deg) rotateX(180deg)"></div>
+    <div class="a" style="left:211px;top:228px;width:332px;height:141px"><img src="imageLayout/layer-0-20260824205834-vvvjj.png" alt="" style="transform:perspective(1000px) rotate(-27deg) rotateX(180deg)"></div>
+
+    <h2 class="a fx up month-title" id="calTitle" style="left:100px;top:84px;width:220px">Tháng 12</h2>
+    <div class="a week" id="week" style="left:25.5px;top:136px;width:368px"></div>
+
+    <h2 class="a fx up std-title" style="left:60px;top:208px;width:300px">Save the date</h2>
+    <a class="a fx up add-cal" id="addCal" target="_blank" rel="noopener" style="left:110px;top:256px;width:200px">+ Thêm vào lịch Google</a>
+
+    <img class="a fx up" src="imageLayout/fwf-20260824203514-hvfda.png" alt="" style="left:41px;top:407.5px;width:318px;height:207px">
+
+    <div class="a fx zoom" style="left:68.8px;top:302px;width:329.7px;height:249px;--d:.2s">
+      <img class="a shadow-soft" src="imageLayout/elm_0000s_0002_1785579634202_1005136413222070383_g5656411048527800034_e187c354984d4457f0b040903c177648-20260823161520-ckkhc.png" alt="" style="left:0;top:0;width:329.7px;height:249px">
+      <div class="a ph" style="left:25px;top:32.6px;width:276.6px;height:183px;transform:rotate(-9deg);background-image:url('images/prewedding/DSC_6630.jpg');background-size:110% auto;background-position:5% 48%"></div>
+      <img class="a" src="imageLayout/thiep-thanh-dat-element_0030_4-20251010171938-qfleq.png" alt="" style="left:126.5px;top:3.6px;width:47.3px;height:55px;transform:rotate(-11deg)">
+    </div>
+
+    <img class="a fx up" src="imageLayout/thiep-thanh-dat-element_0010_24-20251010163910-ff7iz.png" alt="Our story" style="left:80.5px;top:676px;width:244.4px;height:85.2px">
+    <div class="a fx up story" style="left:21.5px;top:778px;width:377px">
+      <p>Từ những ngày đầu bỡ ngỡ đến hôm nay, chúng mình đã cùng nhau đi qua thật nhiều kỷ niệm, để rồi quyết định nắm tay nhau bước vào một hành trình mới.</p>
+      <p>Đám cưới là lời hẹn ước chân thành – cùng vun đắp tổ ấm, cùng sẻ chia mọi buồn vui và cùng đi đến cuối con đường mang tên hạnh phúc.</p>
+    </div>
+
+    <img class="a fx right" src="imageLayout/elm_0004_chatgpt-image-aug-23-2026-02_34_24-pm-20260823162037-lbpx_.png" alt="" style="left:262.8px;top:949px;width:157.4px;height:99.8px">
+
+    <!-- Chú rể -->
+    <div class="a fx left" style="left:10.9px;top:970.5px;width:235.4px;height:259px">
+      <img class="a" src="imageLayout/thiep-phuong-anh-element_0014_rectangle-5-20250930175230-j01-r.png" alt="" style="left:0;top:0;width:235.4px;height:259px">
+      <div class="a ph" style="left:30.5px;top:26.2px;width:174.6px;height:201.8px;transform:rotate(-10deg);background-image:url('images/prewedding/DSC_6323.jpg');background-position:40% 30%"></div>
+    </div>
+    <div class="a fx right role" style="left:231px;top:1057px;width:166px;--d:.2s">
+      <p class="role-t">Chú rể</p><p class="role-n">Duy Tín</p>
+    </div>
+
+    <!-- Cô dâu -->
+    <div class="a fx right" style="left:161.7px;top:1165px;width:235.4px;height:260px">
+      <img class="a" src="imageLayout/thiep-phuong-anh-element_0015_rectangle-5-20250930175230-zqngc.png" alt="" style="left:0;top:0;width:235.4px;height:260px">
+      <div class="a ph" style="left:28.5px;top:25px;width:178.7px;height:205.9px;transform:rotate(9deg);background-image:url('images/prewedding/DSC_5382.jpg');background-position:60% 30%"></div>
+    </div>
+    <div class="a fx left role" style="left:6.9px;top:1265px;width:166px;--d:.2s">
+      <p class="role-t">Cô dâu</p><p class="role-n">Thu Hằng</p>
+    </div>
+
+    <img class="a fx zoom" src="imageLayout/thiep-thanh-dat-element_0030_4-20251010171938-qfleq.png" alt="" style="left:194.4px;top:1151.5px;width:57.4px;height:68.2px;--d:.4s">
+    <div class="a fx left" style="left:0;top:360px;width:118.3px;height:227px;--d:.3s"><img class="sway" src="imageLayout/group-4-copyd-20260824201522-rmr0p.png" alt=""></div>
+  </section>
+
+  <!-- ============ 9. ALBUM ============ -->
+  <section class="sec gallery" style="height:715px">
+    <div class="a g-main" id="gMain" style="left:0;top:0;width:420px;height:625px">
+      <img id="gImg" alt="Ảnh cưới Duy Tín và Thu Hằng">
+      <button class="g-nav prev" id="gPrev" type="button" aria-label="Ảnh trước"><img src="imageLayout/rightbutton.svg" alt=""></button>
+      <button class="g-nav next" id="gNext" type="button" aria-label="Ảnh sau"><img src="imageLayout/rightbutton.svg" alt=""></button>
+      <span class="g-count" id="gCount"></span>
+    </div>
+    <div class="a g-thumbs" id="gThumbs" style="left:0;top:631px;width:420px;height:80px"></div>
+  </section>
+
+  <!-- ============ 10. XÁC NHẬN THAM DỰ ============ -->
+  <section class="sec paper" style="height:545px">
+    <h2 class="a fx up script-title sm" style="left:20px;top:22px;width:380px">Xác nhận tham dự</h2>
+    <p class="a fx up rsvp-note" style="left:29px;top:86px;width:362px">Hãy xác nhận sự có mặt của bạn để chúng mình<br>chuẩn bị đón tiếp một cách chu đáo nhất.<br>Trân trọng!</p>
+    <form class="a fx up rsvp" id="rsvpForm" style="left:29px;top:170px;width:362px">
+      <input class="field" id="f-name" name="name" required maxlength="100" placeholder="Tên của bạn*" autocomplete="name">
+      <textarea class="field" id="f-msg" name="message" maxlength="1000" placeholder="Gửi lời nhắn đến cô dâu chú rể"></textarea>
+      <select class="field" id="f-attend" name="attend" required>
+        <option value="" disabled selected>Bạn sẽ đến chứ?*</option>
         <option>Chắc chắn rồi, mình sẽ đến</option>
         <option>Rất tiếc, mình không thể đến</option>
       </select>
-      <label for="f-guests">Số người</label>
-      <select class="field" id="f-guests"><option>1</option><option>2</option><option>3</option><option>4+</option></select>
-      <label for="f-side">Bạn là khách mời của ai?</label>
-      <select class="field" id="f-side"><option value="trai">Chú rể</option><option value="gai">Cô dâu</option></select>
-      <label for="f-msg">Lời chúc</label>
-      <textarea class="field" id="f-msg" placeholder="Gửi đôi lời đến cô dâu chú rể..."></textarea>
-      <button class="pill" type="submit">Gửi xác nhận</button>
+      <select class="field" id="f-guests" name="guests">
+        <option value="1">Số người tham dự: 1</option>
+        <option value="2">Số người tham dự: 2</option>
+        <option value="3">Số người tham dự: 3</option>
+        <option value="4+">Số người tham dự: 4+</option>
+      </select>
+      <select class="field" id="f-side" name="side">
+        <option value="trai">Khách mời của Chú rể</option>
+        <option value="gai">Khách mời của Cô dâu</option>
+      </select>
+      <button class="btn" type="submit">Gửi lời nhắn &amp; xác nhận</button>
     </form>
-    <div class="thanks" id="thanksMsg">Cảm ơn bạn rất nhiều!<br>Hẹn gặp bạn trong ngày vui nhé ♥</div>
+  </section>
+
+  <!-- ============ 11. LỜI CHÚC ============ -->
+  <section class="sec plaster" style="height:585px">
+    <h2 class="a fx up wish-title" style="left:20px;top:34px;width:380px">Your Wishes</h2>
+    <p class="a fx up wish-sub" style="left:20px;top:72px;width:380px">Những lời chúc yêu thương gửi đến chúng mình</p>
+    <div class="a wish-list" id="wishList" style="left:22px;top:128px;width:376px;height:425px">
+      <p class="wish-empty">Đang tải lời chúc...</p>
+    </div>
+  </section>
+
+  <!-- ============ 12. HỘP MỪNG CƯỚI ============ -->
+  <section class="sec paper" style="height:440px">
+    <h2 class="a fx up script-title sm" style="left:20px;top:22px;width:380px">Hộp mừng cưới</h2>
+    <p class="a fx up gift-note" style="left:40px;top:88px;width:340px">Sự hiện diện của bạn là món quà quý giá nhất. Nếu muốn gửi lời chúc từ xa, bạn có thể mở phong bì bên dưới.</p>
+    <button class="a fx zoom gift-btn" id="giftOpen" type="button" aria-label="Mở hộp mừng cưới" style="left:66px;top:160px;width:288px;height:230px">
+      <img class="a" src="imageLayout/fwf-20260824203514-hvfda.png" alt="" style="left:0;top:20px;width:288px;height:189px">
+      <img class="a gift-seal" src="imageLayout/thiep-thanh-dat-element_0030_4-20251010171938-qfleq.png" alt="" style="left:119px;top:112px;width:50px;height:59px">
+      <img class="a gift-hand" src="imageLayout/fff-20250420034256-byv87.png" alt="" style="left:160px;top:150px;width:46px;height:46px">
+      <span class="sp" style="left:12px;top:6px">✦</span>
+      <span class="sp" style="left:262px;top:22px;--d:.6s">✦</span>
+      <span class="sp" style="left:250px;top:196px;--d:1.2s">✦</span>
+    </button>
+    <p class="a gift-hint" style="left:0;top:398px;width:420px">Nhấn để mở</p>
+  </section>
+
+  <!-- ============ 13. THANK YOU ============ -->
+  <section class="sec paper" style="height:700px">
+    <img class="a" src="imageLayout/chatgpt-image-aug-25-2026-03_34_25-am-20260824203725-tcwup.png" alt="" style="left:0;top:26px;width:421px;height:491px">
+    <div class="a" style="left:29.7px;top:0;width:366px;height:420px;overflow:hidden">
+      <div class="a fx rise" style="left:0;top:78.7px;width:365.6px;height:271.5px">
+        <img class="a" src="imageLayout/elm_0002_92f911030b0441521a1e1adac1bc4f39-20260823163025-wlkl6.png" alt="" style="left:0;top:0;width:365.6px;height:271.5px">
+        <div class="a ph" style="left:10.3px;top:6.3px;width:345px;height:248px;background-image:url('images/prewedding/DSC_9005.jpg');background-position:center 84%;filter:brightness(72%)"></div>
+        <p class="a ty" style="left:20px;top:10px;width:325px">Thank you!</p>
+      </div>
+    </div>
+    <img class="a fx right" src="imageLayout/elm_0005_chatgpt-image-aug-23-2026-02_34_24-pm-20260823160303-g7qo5.png" alt="" style="left:190px;top:107px;width:290px;height:234px;transform:rotate(-22deg);--d:.5s">
+    <img class="a" src="imageLayout/layer-2-20260824203725-c_gxn.png" alt="" style="left:0;top:252.7px;width:421px;height:265px">
+    <img class="a fx zoom" src="imageLayout/thiep-thanh-dat-element_0030_4-20251010171938-qfleq.png" alt="" style="left:177.3px;top:341px;width:66.7px;height:79.2px;--d:.8s">
+
+    <img class="a fx up" src="imageLayout/z6775552037624_dba7ac0fa616d27483970be6678daa2e-20251029075808--5wfx.png" alt="" style="left:170px;top:515px;width:80px;height:80px">
+    <footer class="a fx up foot" style="left:24px;top:585px;width:372px">
+      Sự hiện diện của quý khách là niềm vinh hạnh của gia đình chúng tôi!
+      <span class="sig">Duy Tín &amp; Thu Hằng</span>
+    </footer>
+  </section>
+</main>
+
+<!-- Lightbox xem ảnh -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Xem ảnh" aria-hidden="true">
+  <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Đóng"><img src="imageLayout/close.svg" alt=""></button>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Ảnh trước"><img src="imageLayout/rightbutton.svg" alt=""></button>
+  <img id="lbImg" alt="">
+  <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Ảnh sau"><img src="imageLayout/rightbutton.svg" alt=""></button>
+  <div class="lb-count" id="lbCount"></div>
+</div>
+
+<!-- Popup cảm ơn sau khi xác nhận -->
+<dialog id="thanksDlg">
+  <div class="dlg thanks-dlg">
+    <div class="a ph" style="left:0;top:0;width:420px;height:272px;background-image:url('images/prewedding/DSC_4415.jpg');background-position:center 18%"></div>
+    <p class="a thanks-text" style="left:31.5px;top:300px;width:357px">Cảm ơn bạn đã dành thời gian phản hồi.<br>Chúng mình vô cùng trân quý sự quan tâm của bạn.</p>
+    <p class="a thanks-big" style="left:40px;top:350px;width:340px">Thank you!</p>
+    <button class="dlg-x" type="button" data-close aria-label="Đóng"><img src="imageLayout/close.svg" alt=""></button>
   </div>
 </dialog>
 
-<!-- Hộp thoại: hộp quà mừng -->
+<!-- Popup hộp mừng cưới -->
 <dialog id="giftDlg">
-  <div class="dlg-head"><h2 class="h">Hộp quà mừng</h2><button class="dlg-x" data-close aria-label="Đóng">&times;</button></div>
-  <div class="dlg-body">
-    <p style="text-align:center;font-size:14px;color:var(--brown-2);margin-bottom:18px">Sự hiện diện của bạn là món quà quý giá nhất. Nếu muốn gửi lời chúc từ xa, bạn có thể quét mã bên dưới.</p>
+  <div class="dlg gift-dlg">
+    <h2 class="script-title sm">Hộp mừng cưới</h2>
+    <p class="gift-dlg-note">Cảm ơn tấm lòng của bạn dành cho chúng mình ♥</p>
     <div class="qrs">
       <div>
         <h4>Chú rể · Duy Tín</h4>
-        <!-- Thay bằng <img src="images/qr-chu-re.png" alt="QR chú rể"> -->
-        <div class="qr">Mã QR chú rể</div>
-        <p>Ngân hàng ...<br>STK: <span class="stk">0000000000</span></p>
+        <div class="qr"><img src="images/qr-chu-re.png" alt="QR chú rể - TPBank" loading="lazy"></div>
+        <p>TPBank<br>NGUYEN DUY TIN<br>STK: <span class="stk">05025305901</span></p>
         <button class="copy" type="button">Copy STK</button>
       </div>
       <div>
         <h4>Cô dâu · Thu Hằng</h4>
-        <!-- Thay bằng <img src="images/qr-co-dau.png" alt="QR cô dâu"> -->
-        <div class="qr">Mã QR cô dâu</div>
-        <p>Ngân hàng ...<br>STK: <span class="stk">1111111111</span></p>
+        <div class="qr"><img src="images/qr-co-dau.png" alt="QR cô dâu - Vietcombank" loading="lazy"></div>
+        <p>Vietcombank<br>TRAN THI THU HANG<br>STK: <span class="stk">9985904118</span></p>
         <button class="copy" type="button">Copy STK</button>
       </div>
     </div>
+    <button class="dlg-x" type="button" data-close aria-label="Đóng"><img src="imageLayout/close.svg" alt=""></button>
   </div>
 </dialog>
 
-<script>
-  /* ===== Thông tin sự kiện theo từng nhà (sửa ở đây) ===== */
-  const SIDES = {
-    trai: {
-      ceremony: { title: 'Lễ Thành Hôn', place: 'Tư gia nhà trai', time: '10:00', date: '2026-12-28', lunar: '20 tháng 11 năm Bính Ngọ' },
-      party: { time: '17:00', date: '2026-12-27', lunar: '19 tháng 11 năm Bính Ngọ', welcome: '16:30',
-               place: 'Tư gia nhà trai', addr: 'Số 06, ngách 79/45, Cụm 1 Tân Lập, Xã Ô Diên, TP.Hà Nội',
-               map: '21.095637,105.723772' },
-    },
-    gai: {
-      ceremony: { title: 'Lễ Vu Quy', place: 'Tư gia nhà gái', time: '09:00', date: '2026-12-28', lunar: '20 tháng 11 năm Bính Ngọ' },
-      party: { time: '17:00', date: '2026-12-27', lunar: '19 tháng 11 năm Bính Ngọ', welcome: '16:30',
-               place: 'Tư gia nhà gái', addr: 'Số 80, đường Phan Xích Tân Hội, Xã Ô Diên , TP.Hà Nội',
-               map: '21.093918, 105.702039' }, // dán toạ độ nhà gái dạng 'vĩ độ,kinh độ'; để trống thì bản đồ tìm theo địa chỉ
-    },
-  };
-  const COUPLE = 'Duy Tín & Thu Hằng';
-
-  const $ = id => document.getElementById(id);
-  const pad = n => String(n).padStart(2, '0');
-  const WD = ['Chủ Nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
-
-  /* Cá nhân hoá theo link: ?name=Tên khách&ben=trai|gai */
-  const params = new URLSearchParams(location.search);
-  const guest = (params.get('name') || '').trim();
-  const ben = params.get('ben') === 'gai' ? 'gai' : 'trai';
-  if (guest) {
-    $('guestName').textContent = guest;
-    $('coverGuest').textContent = guest;
-    $('f-name').value = guest;
-    $('gb-name').value = guest;
-    document.title = `Kính mời ${guest} · Thiệp cưới ${COUPLE}`;
-  }
-  $('f-side').value = ben;
-
-  /* Hiển thị thông tin theo nhà trai / nhà gái */
-  let target = 0;
-  function fillDate(prefix, ev) {
-    const d = new Date(ev.date + 'T00:00:00');
-    $(prefix + '-time').textContent = ev.time;
-    $(prefix + '-wd').textContent = WD[d.getDay()];
-    $(prefix + '-day').textContent = pad(d.getDate());
-    $(prefix + '-mon').textContent = 'Tháng ' + pad(d.getMonth() + 1);
-    $(prefix + '-year').textContent = d.getFullYear();
-    $(prefix + '-lunar').textContent = `(Tức ngày ${ev.lunar})`;
-  }
-  // Link nhúng bản đồ có ghim tại toạ độ, cùng định dạng với "Chia sẻ → Nhúng bản đồ" của Google Maps
-  function pinEmbed(lat, lng) {
-    const dms = (v, p, n) => {
-      const a = Math.abs(v), d = Math.floor(a), m = (a - d) * 60, mi = Math.floor(m);
-      return `${d}°${pad(mi)}'${((m - mi) * 60).toFixed(1)}"${v >= 0 ? p : n}`;
-    };
-    const label = btoa(unescape(encodeURIComponent(`${dms(lat, 'N', 'S')} ${dms(lng, 'E', 'W')}`))).replace(/=+$/, '');
-    return 'https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1200'
-      + `!2d${lng}!3d${lat}!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2z${label}`
-      + '!5e0!3m2!1svi!2s!4v1764000000000!5m2!1svi!2s';
-  }
-
-  function showSide(s) {
-    const { ceremony: ce, party: pa } = SIDES[s];
-    $('infoCard').classList.toggle('bride-first', s === 'gai');
-    $('ceTitle').textContent = `${ce.title} được cử hành tại\n${ce.place}`;
-    fillDate('ce', ce);
-    fillDate('pa', pa);
-    $('twin').innerHTML = (pa.welcome ? `<div><span>Đón khách</span><b>${pa.welcome}</b></div>` : '') + `<div><span>Khai tiệc</span><b>${pa.time}</b></div>`;
-    $('paPlace').textContent = pa.place;
-    $('paAddr').textContent = pa.addr;
-    // Bản đồ + chỉ đường: ưu tiên toạ độ (map) để ghim đúng nhà, không có thì tìm theo địa chỉ
-    const q = encodeURIComponent(`${pa.place}, ${pa.addr}`);
-    const [lat, lng] = (pa.map || '').split(',').map(Number);
-    const hasPin = isFinite(lat) && isFinite(lng) && pa.map;
-    $('map').src = hasPin ? pinEmbed(lat, lng) : `https://maps.google.com/maps?q=${q}&output=embed`;
-    $('dirLink').href = `https://www.google.com/maps/dir/?api=1&destination=${hasPin ? lat + ',' + lng : q}`;
-
-    target = new Date(`${pa.date}T${pa.time}:00+07:00`);
-    const iso = d => d.toISOString().replace(/[-:]|\.\d{3}/g, '');
-    $('addCal').href = 'https://www.google.com/calendar/render?action=TEMPLATE'
-      + `&text=${encodeURIComponent('Đám cưới ' + COUPLE)}`
-      + `&dates=${iso(target)}/${iso(new Date(+target + 3 * 36e5))}`
-      + `&location=${q}&ctz=Asia/Ho_Chi_Minh`;
-    tick();
-
-    // Lịch tháng: đánh dấu trái tim vào các ngày có sự kiện của nhà này
-    const cd = new Date(pa.date + 'T00:00:00');
-    const y = cd.getFullYear(), m = cd.getMonth();
-    const marked = [ce, pa].map(e => new Date(e.date + 'T00:00:00')).filter(d => d.getMonth() === m).map(d => d.getDate());
-    $('calTitle').textContent = `Tháng ${m + 1} / ${y}`;
-    let html = '<div></div>'.repeat((new Date(y, m, 1).getDay() + 6) % 7);
-    const days = new Date(y, m + 1, 0).getDate();
-    for (let i = 1; i <= days; i++) {
-      html += marked.includes(i)
-        ? `<div class="on"><svg><use href="#heart"/></svg><span>${i}</span></div>`
-        : `<div>${i}</div>`;
-    }
-    $('calGrid').innerHTML = html;
-  }
-
-  /* Đếm ngược */
-  function tick() {
-    const diff = Math.max(0, target - Date.now());
-    $('countdown').innerHTML = diff
-      ? `Còn <b>${Math.floor(diff / 864e5)}</b> ngày <b>${pad(Math.floor(diff / 36e5) % 24)}</b> giờ <b>${pad(Math.floor(diff / 6e4) % 60)}</b> phút <b>${pad(Math.floor(diff / 1e3) % 60)}</b> giây`
-      : 'Ngày vui đã đến ♥';
-  }
-  showSide(ben);
-  setInterval(tick, 1000);
-
-  /* Lá rơi trên màn hình mở thiệp */
-  const LEAF_COLORS = ['#c9a97e', '#918077', '#b89b78', '#e6d6c4'];
-  const pick = a => a[Math.floor(Math.random() * a.length)];
-  const SPARK_COLORS = ['#e8cfa3', '#f3e3c6', '#fffaf0', '#d9b98a'];
-  function leaf(type = 'leaf') {
-    const l = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-    l.setAttribute('viewBox', '0 0 24 24');
-    l.innerHTML = `<use href="#${type}"/>`;
-    l.style.color = pick(type === 'spark' ? SPARK_COLORS : LEAF_COLORS);
-    l.style.fontSize = 10 + Math.random() * 14 + 'px';
-    if (type === 'spark') l.classList.add('sp');
-    return l;
-  }
-  for (let i = 0; i < 12; i++) {
-    const l = leaf(), dur = 18 + Math.random() * 8;
-    l.style.left = 5 + Math.random() * 90 + '%';
-    l.style.setProperty('--sway', (Math.random() - .5) * 60 + 'px');
-    l.style.animationDuration = dur + 's';
-    l.style.animationDelay = -Math.random() * dur + 's';
-    $('falls').appendChild(l);
-  }
-
-  /* Lá, tim và lấp lánh bung toả từ chỗ dấu sáp vỡ */
-  const TYPES = ['leaf', 'leaf', 'spark', 'spark', 'heartC'];
-  function burst(x, y) {
-    for (let i = 0; i < 40; i++) {
-      const a = 2 * Math.PI * i / 40 + (Math.random() - .5) * .4, r = 25 + 60 * Math.random();
-      const type = TYPES[i % TYPES.length], l = leaf(type);
-      l.style.fontSize = (type === 'spark' ? 8 + Math.random() * 12 : 10 + Math.random() * 16) + 'px';
-      l.style.left = x + 'px';
-      l.style.top = y + 'px';
-      l.style.setProperty('--dx', Math.cos(a) * r * 5 + 'px');
-      l.style.setProperty('--dy', Math.sin(a) * r * 5 + 'px');
-      l.style.setProperty('--rot-start', (Math.random() - .5) * 30 + 'deg');
-      l.style.setProperty('--rot-end', (Math.random() - .5) * 360 + 'deg');
-      l.style.animationDelay = Math.random() * .15 + 's';
-      $('burst').appendChild(l);
-    }
-  }
-
-  /* Mưa lá, tim, lấp lánh rơi nhẹ một lượt phủ lên trang thiệp */
-  function shower() {
-    const box = document.createElement('div');
-    box.className = 'shower';
-    box.setAttribute('aria-hidden', 'true');
-    for (let i = 0; i < 22; i++) {
-      const l = leaf(TYPES[i % TYPES.length]);
-      l.style.left = Math.random() * 100 + '%';
-      l.style.setProperty('--sway', (Math.random() - .5) * 80 + 'px');
-      l.style.animationDuration = 7 + Math.random() * 4 + 's';
-      l.style.animationDelay = Math.random() * 2.5 + 's';
-      box.appendChild(l);
-    }
-    document.body.appendChild(box);
-    setTimeout(() => box.remove(), 14000);
-  }
-
-  /* Tiếng chuông "ting" nhẹ khi mở thiệp */
-  function chime() {
-    try {
-      const ctx = new (window.AudioContext || window.webkitAudioContext)(), t = ctx.currentTime;
-      const tone = (f, start, peak, len, at = t) => {
-        const o = ctx.createOscillator(), g = ctx.createGain();
-        o.connect(g); g.connect(ctx.destination); o.type = 'sine';
-        o.frequency.setValueAtTime(f, start);
-        g.gain.setValueAtTime(0, at);
-        g.gain.linearRampToValueAtTime(peak, start + .01);
-        g.gain.exponentialRampToValueAtTime(.001, start + len);
-        o.start(start); o.stop(start + len);
-      };
-      [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, t + .1 * i, .035 - .005 * i, 1.8));
-      [1567.98, 2093].forEach((f, i) => tone(f, t + .35 + .1 * i, .015, 1.2));
-      const o = ctx.createOscillator(), g = ctx.createGain(), lp = ctx.createBiquadFilter();
-      o.connect(lp); lp.connect(g); g.connect(ctx.destination);
-      o.type = 'sine'; o.frequency.setValueAtTime(261.63, t);
-      lp.type = 'lowpass'; lp.frequency.value = 400;
-      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.025, t + .4);
-      g.gain.setValueAtTime(.02, t + 1); g.gain.exponentialRampToValueAtTime(.001, t + 2.5);
-      o.start(t); o.stop(t + 2.5);
-      setTimeout(() => {
-        const n = ctx.currentTime;
-        [783.99, 987.77, 1174.66, 1567.98].forEach((f, i) => tone(f, n + .06 * i, .025, .6, n));
-      }, 1200);
-    } catch (e) {}
-  }
-
-  /* Mở thiệp:
-     0s     dấu sáp trái tim phóng to, toả sáng, chớp sáng + vòng sóng
-     0.45s  lá/tim/lấp lánh bung ra
-     0.8s   thiệp (kèm dấu sáp) bay lên, vệt sáng giữa màn hình
-     1.3s   hai cánh cửa mở ra, trang thiệp hiện dần + mưa lá
-     2.45s  màn hình mở thiệp mờ hẳn */
-  const audio = $('audio'), musicBtn = $('music'), cover = $('cover');
-  audio.addEventListener('error', () => musicBtn.remove());
-  audio.addEventListener('play', () => musicBtn.classList.add('playing'));
-  audio.addEventListener('pause', () => musicBtn.classList.remove('playing'));
-  // Phát nhạc ngay trong lúc bấm mở thiệp (trình duyệt chỉ cho phát khi người dùng bấm), âm lượng tăng dần
-  function playMusic() {
-    let v = .15;
-    audio.volume = v;
-    audio.play().then(() => {
-      const f = setInterval(() => { v = Math.min(1, v + .05); audio.volume = v; if (v >= 1) clearInterval(f); }, 100);
-    }).catch(() => {});
-  }
-  $('openBtn').addEventListener('click', e => {
-    if (cover.classList.contains('opening')) return;
-    e.currentTarget.setAttribute('aria-busy', 'true');
-    playMusic();
-    chime();
-    const r = $('seal').getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
-    cover.classList.add('opening');
-    setTimeout(() => burst(x, y), 450);
-    setTimeout(() => cover.classList.add('away'), 800);
-    setTimeout(() => {
-      cover.classList.add('split');
-      document.body.classList.add('opened');
-      document.body.classList.remove('locked');
-      musicBtn.hidden = false;
-      shower();
-    }, 1300);
-    setTimeout(() => cover.classList.add('hide'), 2450);
-    setTimeout(() => cover.remove(), 3050);
-  });
-  musicBtn.addEventListener('click', () => {
-    if (audio.paused) { audio.volume = 1; audio.play().catch(() => {}); }
-    else audio.pause();
-  });
-
-  /* Hiện dần khi cuộn */
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-  /* Album 3D: tự chuyển, vuốt, bấm để phóng to */
-  const figs = [...document.querySelectorAll('#flow figure')];
-  const n = figs.length;
-  let fi = 0, auto;
-  function layout() {
-    figs.forEach((f, i) => {
-      let d = (i - fi + n) % n;
-      if (d > n / 2) d -= n;
-      const a = Math.abs(d);
-      f.style.transform = `translate(calc(-50% + ${d * 60}%), -50%) translateZ(${-150 * a}px) rotateY(${45 * d}deg) scale(${a === 0 ? 1 : a === 1 ? .85 : .7})`;
-      f.style.opacity = [1, .75, .5, .3, .3][a] ?? 0;
-      f.style.zIndex = 100 - a;
-      f.classList.toggle('cur', a === 0);
-    });
-    $('flowCount').textContent = `${fi + 1} / ${n}`;
-  }
-  function go(i) { fi = (i + n) % n; layout(); clearInterval(auto); auto = setInterval(() => go(fi + 1), 4000); }
-  figs.forEach((f, i) => f.addEventListener('click', () => i === fi ? openLb(i) : go(i)));
-  $('flowPrev').onclick = () => go(fi - 1);
-  $('flowNext').onclick = () => go(fi + 1);
-  let fx = 0;
-  $('flow').addEventListener('touchstart', e => fx = e.touches[0].clientX, { passive: true });
-  $('flow').addEventListener('touchend', e => {
-    const dx = e.changedTouches[0].clientX - fx;
-    if (Math.abs(dx) > 40) go(fi + (dx < 0 ? 1 : -1));
-  });
-  go(0);
-
-  /* Lightbox */
-  const lb = $('lightbox'), lbImg = $('lbImg');
-  let cur = 0;
-  function show(i) {
-    cur = (i + n) % n;
-    lbImg.src = figs[cur].querySelector('img').src;
-    lbImg.style.animation = 'none'; lbImg.offsetHeight; lbImg.style.animation = '';
-    $('lbCount').textContent = `${cur + 1} / ${n}`;
-  }
-  function openLb(i) { show(i); lb.classList.add('open'); clearInterval(auto); }
-  const closeLb = () => { lb.classList.remove('open'); go(cur); };
-  $('lbClose').onclick = closeLb;
-  $('lbPrev').onclick = () => show(cur - 1);
-  $('lbNext').onclick = () => show(cur + 1);
-  lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
-  document.addEventListener('keydown', e => {
-    if (!lb.classList.contains('open')) return;
-    if (e.key === 'Escape') closeLb();
-    if (e.key === 'ArrowLeft') show(cur - 1);
-    if (e.key === 'ArrowRight') show(cur + 1);
-  });
-  let sx = 0;
-  lb.addEventListener('touchstart', e => sx = e.touches[0].clientX, { passive: true });
-  lb.addEventListener('touchend', e => {
-    const dx = e.changedTouches[0].clientX - sx;
-    if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1));
-  });
-
-  /* Hộp thoại */
-  $('rsvpOpen').onclick = () => $('rsvpDlg').showModal();
-  $('giftOpen').onclick = () => $('giftDlg').showModal();
-  document.querySelectorAll('dialog').forEach(d => {
-    d.querySelector('[data-close]').onclick = () => d.close();
-    d.addEventListener('click', e => { if (e.target === d) d.close(); });
-  });
-
-  /* Copy số tài khoản */
-  document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', () => {
-    navigator.clipboard.writeText(b.parentElement.querySelector('.stk').textContent).then(() => {
-      b.textContent = 'Đã copy ✓';
-      setTimeout(() => b.textContent = 'Copy STK', 1800);
-    });
-  }));
-
-  /* RSVP + lời chúc lưu vào Google Sheet (xem google-apps-script.gs) */
-  const SHEET_URL = 'https://script.google.com/macros/s/AKfycbzXoELhMAi1zTumgppToBxbY0KjIeKameKl1Bzbc7BFnVpp4NvBcCBmw6HJxxiEZ-6Y/exec'; // dán link Web App (https://script.google.com/macros/s/.../exec) vào đây
-  const wishList = $('wishList');
-
-  function addWish(w, atTop) {
-    const el = document.createElement('div');
-    el.className = 'wish';
-    el.innerHTML = '<header><b></b><span></span></header><p></p>';
-    el.querySelector('b').textContent = w.name || 'Khách mời';
-    const t = w.time ? new Date(w.time) : null;
-    el.querySelector('span').textContent = t && !isNaN(t) ? t.toLocaleString('vi-VN', { hour: '2-digit', minute: '2-digit', day: 'numeric', month: 'numeric', year: 'numeric' }) : '';
-    el.querySelector('p').textContent = w.message;
-    wishList.querySelector('.wish-empty')?.remove();
-    atTop ? wishList.prepend(el) : wishList.appendChild(el);
-  }
-
-  if (SHEET_URL) {
-    fetch(SHEET_URL).then(r => r.json()).then(data => {
-      data.wishes.forEach(w => addWish(w));
-    }).catch(() => { wishList.innerHTML = '<p class="wish-empty">Chưa tải được lời chúc.</p>'; });
-  }
-
-  // Gửi lên Sheet; thành công thì gọi done()
-  function send(data, btn, done) {
-    if (!SHEET_URL) return done();
-    const label = btn.textContent;
-    btn.disabled = true;
-    btn.textContent = 'Đang gửi...';
-    fetch(SHEET_URL, { method: 'POST', body: JSON.stringify(data) })
-      .then(r => r.json())
-      .then(j => { if (!j.ok) throw new Error(); done(); })
-      .catch(() => alert('Gửi chưa thành công, bạn thử lại giúp mình nhé!'))
-      .finally(() => { btn.disabled = false; btn.textContent = label; });
-  }
-
-  $('rsvpForm').addEventListener('submit', e => {
-    e.preventDefault();
-    const data = {
-      name: $('f-name').value,
-      attend: $('f-attend').value,
-      guests: $('f-guests').value,
-      side: $('f-side').selectedOptions[0].text,
-      message: $('f-msg').value,
-    };
-    send(data, e.target.querySelector('button'), () => {
-      e.target.style.display = 'none';
-      $('thanksMsg').style.display = 'block';
-      if (data.message.trim()) addWish({ ...data, time: new Date() }, true);
-    });
-  });
-
-  $('gbForm').addEventListener('submit', e => {
-    e.preventDefault();
-    const data = {
-      name: $('gb-name').value,
-      attend: '',
-      guests: '',
-      side: ben === 'gai' ? 'Cô dâu' : 'Chú rể',
-      message: $('gb-msg').value,
-    };
-    send(data, e.target.querySelector('button'), () => {
-      addWish({ ...data, time: new Date() }, true);
-      $('gb-msg').value = '';
-    });
-  });
-</script>
+<script src="js/main.js"></script>
 </body>
 </html>
